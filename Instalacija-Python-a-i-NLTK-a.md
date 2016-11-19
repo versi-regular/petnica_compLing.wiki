@@ -20,10 +20,10 @@
 * U prozoru koji se pojavi odaberite opciju _All packages_ i kliknite na _Download_.
 ![nltk.download()](https://github.com/versi-regular/petnica_compLing/blob/master/img/nltk_download.PNG)
 
-* Za lakši rad biće nam koristan tekst editor koji podržava sintaksu Python-a (_syntax highlighting_). U suštini, dovoljan vam je i Notepad koji već imate na vašim računarima, međutim, biće vam lakše i preglednije ako koristite napredniji tekst editor. Moj omiljeni je Sublime, koji možete skinuti na: [https://www.sublimetext.com/3](https://download.sublimetext.com/Sublime%20Text%20Build%203126%20Setup.exe).
+* Za lakši rad biće vam koristan tekst editor koji podržava sintaksu Python-a (_syntax highlighting_). U suštini, dovoljan vam je i Notepad koji već imate na vašim računarima, međutim, biće vam lakše i preglednije ako koristite napredniji tekst editor. Moj omiljeni je Sublime, koji možete skinuti na: [https://www.sublimetext.com/3](https://download.sublimetext.com/Sublime%20Text%20Build%203126%20Setup.exe).
 
 ### Unicode podrška za Windows komandnu liniju:
 
 * Promenite font na _cmd_-u u Lucida Console tako što ćete desnim klikom kliknuti na naslovnu traku (_title bar_) _cmd_-a i odabrati opciju _Properties_. Pod jezičkom _Font_ u polju _Font_ odaberite Lucida Console. Kliknite na _OK_.
 
-* Na komandnoj liniji ukucajte: `chcp 1250` (ovo je potrebno uraditi svaki put prilikom pokretanja _cmd_-a)
+* Za rad sa latiničnim podacima, na komandnoj liniji ukucajte: `chcp 1250` (ovo je potrebno uraditi svaki put prilikom pokretanja _cmd_-a) i udarite Enter.
