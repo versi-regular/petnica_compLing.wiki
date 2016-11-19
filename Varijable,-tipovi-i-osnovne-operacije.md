@@ -43,3 +43,5 @@ type(b)
 ### Niske
 
 ### Liste i skupovi
+
+### Rečnici
