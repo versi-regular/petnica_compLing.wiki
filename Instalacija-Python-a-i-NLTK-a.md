@@ -17,6 +17,9 @@
 
 * Za instalaciju NLTK data fajlova, otvorite _cmd_, zatim ukucajte `python` i udarite Enter. Nakon što se Python učita, ukucajte sledeće `import nltk`, udarite Enter, zatim ukucajte `nltk.download()` i udarite Enter.
 
+* Kada vam se pojavi prozor kao na slici ispod, odaberite opciju _All packages_ i kliknite na dugme _Download_.
+![nltk.download()](https://github.com/versi-regular/petnica_compLing/blob/master/img/nltk_download.PNG)
+
 * Za lakši rad biće nam koristan tekst editor koji podržava sintaksu Python-a (_syntax highlighting_). U suštini, dovoljan vam je i Notepad koji već imate na vašim računarima, međutim, biće vam lakše i preglednije ako koristite napredniji tekst editor. Moj omiljeni je Sublime, koji možete skinuti na: [https://www.sublimetext.com/3](https://download.sublimetext.com/Sublime%20Text%20Build%203126%20Setup.exe).
 
 ### Unicode podrška za Windows komandnu liniju:
