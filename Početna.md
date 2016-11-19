@@ -7,3 +7,4 @@ Cilj vežbi je da vas upozna sa nekim od osnovnih alata i programerskim veština
 ## Sadržaj kursa
 
 1. [Instalacija Python-a i NLTK-a](https://github.com/versi-regular/petnica_compLing/wiki/Instalacija-Python-a-i-NLTK-a)
+2. [Uvod](https://github.com/versi-regular/petnica_compLing/wiki/Uvod)
