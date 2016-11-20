@@ -30,9 +30,9 @@ Varijable mogu imati sadržaj različitih tipova. Neki od njih su:
 
 Tip određene varijable možemo otkriti uz pomoć funkcije `type()` na sledeći način:
 ```python
-a = 3.14
+x = 3.14
 type(a)
-b = "Ovo će biti niska"
+y = "Ovo će biti niska"
 type(b)
 ```
 
@@ -40,8 +40,90 @@ type(b)
 
 ### Bulovi
 
+Tip _bool_ predstavlja istinosne vrednosti `True` i `False`. Pomoću bulova možemo vršiti logičke operacije, na primer:
+```python
+a = True
+b = False
+
+print(not a) # print(not True)
+print(a and b) # print(True and False)
+print(a or b) # print(True or False)
+
+# redosled operatora je not > and > or
+print(a and not b) # print(True and not False)
+```
+
 ### Niske
 
+Niske su nizovi karaktera. One mogu sadržati jedan ili više karaktera. Python 3.x podržava i karaktere sa dijakriticima (jej za Python, pošto ovo nije podrazumevano u većini programskih jezika :)).
+
+```python
+x = "Ja sam niska."
+y = 'I ja sam niska.'
+z = "Niska je rekla: \"Morate da koristite kosu crtu ako želite da koristite navodnike unutar niski.\""
+
+print(x) # print("Ja sam niska.")
+print(y) # print('I ja sam niska.')
+print(z) # print("Niska je rekla: \"Morate da koristite kosu crtu ako želite da koristite navodnike unutar niski.\"")
+```
+
+Ako imamo nisku u kojoj skladištimo neku rečenicu, tu nisku možemo da pretvorimo u listu reči od kojih se ona sastoji uz pomoć metode `.split()` na sledeći način:
+```python
+recenica = "Ja sam i dalje niska."
+lista_reci = recenica.split(" ")
+```
+
+Ako želimo neku nisku da podelimo na listu karaktera od kojih se ona sastoji, možemo to uraditi funkcijom `list()` na sledeći način:
+```python
+niska = "Dokle ću više biti niska!"
+karakteri = list(niska)
+```
+
 ### Liste i skupovi
+
+Liste i skupovi su kolekcije elemenata. Elementi kolekcije mogu biti brojevi, niske, liste, uređeni parovi, skupovi, rečnici, bulovi ili kombinacija svih ovih tipova.
+
+```python
+lista_brojeva = [1, 2, 2.5]
+lista_niski = ["ovo", "je", "lista", "niski", "ova", "lista", "je", "kul"]
+lista_svega = [True, "može", "i", "ovo", 5.0, [1, 2, "tri"]]
+```
+
+Elementima liste možemo pristupiti korišćenjem indeksacije na sledeći način:
+```python
+print(lista_brojeva[2])
+print(lista_niski[0])
+print(lista_svega[-1])
+print(lista_svega[-1][2])
+```
+
+Putem indeksacije, u listi možemo i da izmenimo element koji se nalazi na određenom indeksu:
+```python
+print(lista_brojeva)
+lista_brojeva[2] = 3
+print(lista_brojeva)
+```
+
+Listama takođe možemo i da dodajemo nove elemente:
+```python
+print(lista_svega)
+lista_svega.append("ćušpajz") # dodaje element na kraj liste
+print(lista_svega)
+lista_svega.insert(2, "brokoli") # dodaje element pod indeks koji je određen (u ovom slučaju pod indeks 2)
+print(lista_svega)
+```
+
+Skupovi su neuređene kolekcije elemenata. Oni su slični listama, osim što se u njima elementi javljaju po jedan put i ne može im se pristupiti indeksacijom. Kako biste ovo isprobali, od liste `listaNiski` načinite skup korišćenjem funkcije `set()` na sledeći način:
+```python
+skup_niski = set(lista_niski)
+print(lista_niski)
+print(lista_niski[0])
+```
+
+Skupovima nove elemente možemo da dodamo na sledeći način:
+```python
+print(skup_niski)
+skup_niski.add("plaki")
+```
 
 ### Rečnici
