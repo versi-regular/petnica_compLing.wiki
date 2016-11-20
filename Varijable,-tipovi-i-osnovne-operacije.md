@@ -113,7 +113,7 @@ lista_svega.insert(2, "brokoli") # dodaje element pod indeks koji je određen (u
 print(lista_svega)
 ```
 
-Skupovi su neuređene kolekcije elemenata. Oni su slični listama, osim što se u njima elementi javljaju po jedan put i ne može im se pristupiti indeksacijom. Kako biste ovo isprobali, od liste `listaNiski` načinite skup korišćenjem funkcije `set()` na sledeći način:
+Skupovi su neuređene kolekcije elemenata. Oni su slični listama, osim što se u njima elementi javljaju po jedan put i ne može im se pristupiti indeksacijom. Kako biste ovo isprobali, od liste `lista_niski` načinite skup korišćenjem funkcije `set()` na sledeći način:
 ```python
 skup_niski = set(lista_niski)
 print(lista_niski)
