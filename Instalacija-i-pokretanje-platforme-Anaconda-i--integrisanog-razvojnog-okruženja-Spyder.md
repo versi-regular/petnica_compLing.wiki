@@ -1,3 +1,5 @@
+Cilj ovog dela je da vas sprovede kroz instalaciju platforme Anaconda. Instalacijom Anaconde automatski ćete instalirati programski jezik Python i integrisano razvojno okruženje Spyder koji su vam potrebni za rad.
+
 * Kliknite na link koji će vas odvesti na stranicu za skidanje *Anaconda* platforme: https://www.continuum.io/downloads.
 
 * Odaberite jezičak obeležen nazivom operativnog sistema koji koristite.
