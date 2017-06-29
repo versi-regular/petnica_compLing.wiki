@@ -32,20 +32,24 @@ Hello world
 
 [https://en.wikipedia.org/wiki/%22Hello,_World!%22_program](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program)
 
+Ukoliko ste napisali duži kod i želite odjednom da izvršite sve njegove linije, možete kliknuti na taster **F5** na tastaturi ili kliknete na dugme **Run File** označeno simbolom *Play* na gornjem meniju sa alatkama.
+
 ## Čuvanje i ponovno otvaranje sačuvanog koda
 
-* Sačuvajte fajl na lokaciji po izboru. Kao ekstenziju fajla pri čuvanju stavite **.py**. Zapamtite lokaciju.
+Nakon što ste završili sa pisanjem koda, možete ga sačuvati odabirom opcije *File > Save As* na gornjem meniju sa leve strane.
 
+Python programski kod čuva se pod ekstenzijom **.py**. Ime vašeg programa (sve što se nalazi pre tačke koja označava ekstenziju) možete odabrati sami. Najbolje je da naziv fajla bude indikativan i služi kao podsetnik vama i drugima šta je uopšte taj program i/ili koju funkciju on vrši.
 
+Prethodno sačuvani kod možete otvoriti odabirom opcije *File > Open*.
 
 ## Komentari
 
-Pored linija koda, u Python-u je moguće kucati komentare koji se neće izvršiti ili pojaviti nakon izvršavanja izvornog koda. Ako za primer uzmemo kod koji ste malo pre kucali i dodamo komentare, nakon pokretanja izvornog koda pomoću Python-a (kao što ste to uradili u primeru iznad), neće se videti nikakva razlika.
+Pored linija koda, u Python-u je moguće kucati komentare koji se neće izvršiti ili pojaviti nakon izvršavanja izvornog koda. Ako za primer uzmemo kod koji ste malo pre kucali i dodamo komentare, nakon izvršavanja izvornog koda (kao što ste to uradili u primeru iznad), neće se videti nikakva razlika.
 
 U tekst editoru, izmenite svoj **.py** fajl dodajući mu komentare, sačuvajte ga, a zatim ga pokrenite pomoću Python-a:
 ```python
 # Ovo je primer jednolinijskog komentara u Python-u. 
-print("Mnooogo je dugo trajala instalacija sinoć.")
+print("Hello world")
 """
 A ovo je primer
 višelinijskog
