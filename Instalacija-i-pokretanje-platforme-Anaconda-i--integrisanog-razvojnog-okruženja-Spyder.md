@@ -11,13 +11,13 @@ Ukoliko niste sigurni da li je vaš sistem 32-bitni ili 64-bitni:
 
     * Ukoliko imate ikonicu *My Computer* ili *This PC* na desktopu, kliknite na nju desnim klikom i odaberite *Properties*. 
 
-    * Ukoliko nemate ikonicu na desktopu, kliknite na *Start* i potražite *My Computer* ili *This PC*, kliknite na naziv desnim klikom i odaberite *Properties*.
+    * Ukoliko nemate ikonicu na desktopu, kliknite na *Start* dugme na task bar-u i potražite *My Computer* ili *This PC*, kliknite na naziv desnim klikom i odaberite *Properties*.
 
     * Pod *System -> System type* možete pronaći informaciju.
 
 * Pratite uputstva instalera.
 
-* Nakon instalacije, kliknite na *Start* i potažite *Anaconda Navigator* među instaliranim programima. Kliknite na naziv. 
+* Nakon instalacije, kliknite na *Start* dugme na task bar-u i potažite *Anaconda Navigator* među instaliranim programima. Kliknite na naziv. 
 (NAPOMENA: Učitavanje platforme može potrajati nekoliko sekundi.)
 
 * Nakon što se platforma učita, pronađite karticu *spyder* i kliknite na dugme *Launch*. (NAPOMENA: Na sporijim računarima učitavnanje okruženja može da potraje i do jednog minuta.)
