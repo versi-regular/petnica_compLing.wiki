@@ -13,7 +13,7 @@ Ukoliko niste sigurni da li je vaš sistem 32-bitni ili 64-bitni:
 
     * Ukoliko nemate ikonicu na desktopu, kliknite na *Start* i potražite *My Computer* ili *This PC*, kliknite na naziv desnim klikom i odaberite *Properties*.
 
-    * Pod *System -> System type:* možete pronaći informaciju.
+    * Pod *System -> System type* možete pronaći informaciju.
 
 * Pratite uputstva instalera.
 
