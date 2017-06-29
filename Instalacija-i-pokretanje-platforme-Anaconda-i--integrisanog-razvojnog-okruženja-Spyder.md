@@ -20,4 +20,8 @@ Ukoliko niste sigurni da li je vaš sistem 32-bitni ili 64-bitni:
 * Nakon instalacije, kliknite na *Start* i potažite *Anaconda Navigator* među instaliranim programima. Kliknite na naziv. 
 (NAPOMENA: Učitavanje platforme može potrajati nekoliko sekundi.)
 
-* Nakon što se platforma učita, pronađite karticu *spyder* i kliknite na dugme *Launch*.
+* Nakon što se platforma učita, pronađite karticu *spyder* i kliknite na dugme *Launch*. (NAPOMENA: Na sporijim računarima učitavnanje okruženja može da potraje i do jednog minuta.)
+
+* Ukoliko je sve prošlo kako treba, pred vama je prozor nalik ovome
+
+![Spyder IDE](https://github.com/versi-regular/petnica_compLing/blob/master/img/spyder_ide.png)
