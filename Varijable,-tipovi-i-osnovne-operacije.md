@@ -53,9 +53,30 @@ print(a or b) # print(True or False)
 print(a and not b) # print(True and not False)
 ```
 
+Bulovi se najčešće koriste u uslovima kojima ćemo se baviti kasnije. Uslovi uopšteno imaju formu "*Ako je nešto `True/False`, onda uradi: ...*".
+
+Upotrebom relacionih operatora možemo porediti promenljive bilo kog tipa i dobiti vrednost koja je tipa bul.
+
+Relacioni operatori su:
+* veće: **>**
+* manje: **<**
+* veće ili jednako: **>=**
+* manje ili jednako: **<=**
+* jednako: **==**
+* nejednako: **!=**
+
+Isprobajte sledeće:
+```python
+print(1 == 2)
+print(1458 + 8597 == 10055)
+print(5 + 5 < 6 + 6)
+print(8 + 4 >= 8 + 5)
+print("kolač" != "torta")
+```
+
 ### Niske
 
-Niske su nizovi karaktera. One mogu sadržati jedan ili više karaktera. Python 3.x podržava i karaktere sa dijakriticima (jej za Python, pošto ovo nije podrazumevano u većini programskih jezika :)).
+Niske su nizovi karaktera. One mogu sadržati jedan ili više karaktera. Python 3.x podržava i karaktere sa dijakriticima i ćirilične karaktere (jej za Python, pošto ovo nije podrazumevano u većini programskih jezika :)).
 
 ```python
 x = "Ja sam niska."
@@ -69,8 +90,8 @@ print(z) # print("Niska je rekla: \"Morate da koristite kosu crtu ako želite da
 
 Ako imamo nisku u kojoj skladištimo neku rečenicu, tu nisku možemo da pretvorimo u listu reči od kojih se ona sastoji uz pomoć metode `.split()` na sledeći način:
 ```python
-recenica = "Ja sam i dalje niska."
-lista_reci = recenica.split(" ")
+rečenica = "Ja sam i dalje niska."
+lista_reči = recenica.split(" ")
 ```
 
 Ako želimo neku nisku da podelimo na listu karaktera od kojih se ona sastoji, možemo to uraditi funkcijom `list()` na sledeći način:
