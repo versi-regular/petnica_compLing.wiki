@@ -213,7 +213,6 @@ ___
 
 BONUS: Ispišite tekst pesme Dodole unatrag tako da poslednja rečenica bude prva, a prva poslednja, zatim i da poslednja reč u svakoj rečenici bude prva, a prva reč bude poslednja.
 
-```
-#!python
+```python
 dodole = "Oj, dodole, mili Bože\noj, dodo, dodole\nNaša doda Boga moli\noj, dodo, dodole\nSitna kiša da zarosi\noj, dodo, dodole\nNaša polja da potopi\noj, dodo, dodole\nI da rodi bel' pšenica\noj, dodo, dodole\nI kukuruz sa dva klasa\noj, dodo, dodole\nŠto molila umolila\noj, dodo, dodole\nSitna kiša zarosila\noj, dodo, dodole\nNaša polja potopila\noj, dodo, dodole\nI rodila bel' pšenica\noj, dodo, dodole\nI kukuruz sa dva klasa\noj, dodo, dodole"
 ```
