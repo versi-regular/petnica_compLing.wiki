@@ -209,3 +209,18 @@ skup_niski.add("razumeš")
 ```
 
 ### Rečnici
+
+Rečnici su takođe kolekcije elemenata ali se razlikuju od listi i skupova po tome što sadrže rečničku odrednicu koja se zove *ključ* *(key)* i rečnički unos koji se zove *vrednost* *(value)*
+
+```python
+telefonski_imenik = {"Paja Patak": 123456, "Mini Maus": 234567, "Šilja: "345678}
+vukajlija = {"sojanica": "Posna pljeskavica. Garantovano bez trihinele.", "jahanje": "Omiljena aktivnost šefova za koju je potrebno da radnik ima konjske živce.", "šef": "Čovek koji nema smisao za umor."}
+vrste_reči = {"imenice": ["polaznik", "seminar", "lingvistika", "Isidora"], "glagoli": ["slušati", "crtati", "jesti"], "zamenice": ["on", "ona", "ono"]}
+```
+
+Rečnički unos neke odrednice možemo da prikažemo pozivanjem vrednosti ključa tako što ćemo prvo navesti naziv promenljive rečnika, zatim u uglastim zagradama vrednost ključa `rečnik[ključ]`.
+
+```python
+print(telefonski_imenik["Mini Maus"])
+print(vrste_reči["imenice"])
+```
