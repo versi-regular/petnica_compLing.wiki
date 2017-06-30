@@ -71,6 +71,7 @@ print(1458 + 8597 == 10055)
 print(5 + 5 < 6 + 6)
 print(8 + 4 >= 8 + 5)
 print("kolač" != "torta")
+print(len("kolač") != len("torta"))
 ```
 
 ### Niske
@@ -87,7 +88,7 @@ print(y) # print('I ja sam niska.')
 print(z) # print("Niska je rekla: \"Morate da koristite kosu crtu ako želite da koristite navodnike unutar niski.\"")
 ```
 
-Dve promenljive koje su niske možemo da spojimo operacijom konkatenacije.
+Dve promenljive koje su niske možemo da spojimo operacijom konkatenacije uz pomoć operatora +.
 
 ```python
 p = "Prvi program koji smo napisali bio je:"
@@ -98,7 +99,7 @@ r = p + q
 
 Ako imamo nisku u kojoj skladištimo neku rečenicu, tu nisku možemo da pretvorimo u listu reči od kojih se ona sastoji uz pomoć metode `.split()` na sledeći način:
 ```python
-rečenica = "Ja sam i dalje niska."
+rečenica = "Ja više neću biti niska."
 lista_reči = rečenica.split(" ")
 ```
 
@@ -136,7 +137,7 @@ Indeksacija u Python-u ima nekoliko specifičnih karakteristika:
 
 ### ZADATAK 2:
 
-Nakon što iz izdvojimo reči iz nekog teksta, ponekad će nam biti potrebno da izvršimo segmentaciju na morfeme. Jedna moguća segmentacija jeste ovajanje derivacionih sufiksa od tvorbene osnove. Na sledećim primerima, uz pomoć indeksacije dodelite novim promenljivama vrednosti osnova odnosno sufiksa sledećih reči.
+Nakon što iz izdvojimo reči iz nekog teksta, ponekad će nam biti potrebno da izvršimo segmentaciju na morfeme. Jedna moguća segmentacija jeste odvajanje derivacionih sufiksa od tvorbene osnove. Na sledećim primerima, uz pomoć indeksacije dodelite novim promenljivama vrednosti osnova odnosno sufiksa sledećih reči.
 
 ```python
 reč1 = "pevač"
@@ -153,12 +154,8 @@ x = "loš"
 y = "Miloš"
 z = "dobar"
 
-# ekvivalentni izrazi
-print("loš" in "Miloš")
-print(x in y)
-# ekvivalentni izrazi
-print("dobar" in "Miloš")
-print(z in y)
+print(x in y) #print("loš" in "Miloš")
+print(z in y) #print("dobar" in "Miloš")
 ```
 
 ### Liste i skupovi
@@ -172,6 +169,7 @@ lista_svega = [True, "može", "i", "ovo", 5.0, [1, 2, "tri"]]
 ```
 
 Elementima liste možemo pristupiti korišćenjem indeksacije na sledeći način:
+
 ```python
 print(lista_brojeva[2])
 print(lista_niski[0])
@@ -180,6 +178,7 @@ print(lista_svega[-1][2])
 ```
 
 Putem indeksacije, u listi možemo i da izmenimo element koji se nalazi na određenom indeksu:
+
 ```python
 print(lista_brojeva)
 lista_brojeva[2] = 3
@@ -196,6 +195,7 @@ print(lista_svega)
 ```
 
 Skupovi su neuređene kolekcije elemenata. Oni su slični listama, osim što se u njima elementi javljaju po jedan put i ne može im se pristupiti indeksacijom. Kako biste ovo isprobali, od liste `lista_niski` načinite skup korišćenjem funkcije `set()` na sledeći način:
+
 ```python
 skup_niski = set(lista_niski)
 print(lista_niski)
@@ -210,7 +210,7 @@ skup_niski.add("razumeš")
 
 ### Rečnici
 
-Rečnici su takođe kolekcije elemenata ali se razlikuju od listi i skupova po tome što sadrže rečničku odrednicu koja se zove *ključ* (*key*) i rečnički unos koji se zove *vrednost* (*value*).
+Rečnici su takođe kolekcije elemenata ali se razlikuju od listi i skupova po tome što sadrže rečničku odrednicu koju zovemo *ključ* (*key*) i rečnički unos koji se zove *vrednost* (*value*).
 
 ```python
 telefonski_imenik = {"Paja Patak": 123456, "Mini Maus": 234567, "Šilja: "345678}
