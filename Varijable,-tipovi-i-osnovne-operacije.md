@@ -210,7 +210,7 @@ skup_niski.add("razumeš")
 
 ### Rečnici
 
-Rečnici su takođe kolekcije elemenata ali se razlikuju od listi i skupova po tome što sadrže rečničku odrednicu koja se zove *ključ* *(key)* i rečnički unos koji se zove *vrednost* *(value)*
+Rečnici su takođe kolekcije elemenata ali se razlikuju od listi i skupova po tome što sadrže rečničku odrednicu koja se zove *ključ* (*key*) i rečnički unos koji se zove *vrednost* (*value*).
 
 ```python
 telefonski_imenik = {"Paja Patak": 123456, "Mini Maus": 234567, "Šilja: "345678}
@@ -218,9 +218,42 @@ vukajlija = {"sojanica": "Posna pljeskavica. Garantovano bez trihinele.", "jahan
 vrste_reči = {"imenice": ["polaznik", "seminar", "lingvistika", "Isidora"], "glagoli": ["slušati", "crtati", "jesti"], "zamenice": ["on", "ona", "ono"]}
 ```
 
-Rečnički unos neke odrednice možemo da prikažemo pozivanjem vrednosti ključa tako što ćemo prvo navesti naziv promenljive rečnika, zatim u uglastim zagradama vrednost ključa `rečnik[ključ]`.
+Rečnički unos neke odrednice možemo da prikažemo pozivanjem vrednosti ključa tako što ćemo prvo navesti naziv rečnika, zatim u uglastim zagradama navesti ključ u formi: `rečnik[ključ]`.
 
 ```python
 print(telefonski_imenik["Mini Maus"])
 print(vrste_reči["imenice"])
 ```
+
+Rečničkim odrednicama u bilo kom trenutku možemo da dodelimo novu vrednost na sledeći način:
+
+```python
+vukajlija["šef"] = "Miloš"
+print(vukajlija)
+```
+
+Ukoliko želimo da izlistamo sve ključeve rečnika, možemo to uraditi pomoću metoda `.keys()`.
+
+```python
+print(telefonski_imenik.keys())
+```
+
+Ukoliko želimo da izlistamo sve vrednosti u rečniku, možemo to uraditi pomoću metoda `.values()`.
+```python
+print(vrste_reči.values())
+```
+
+Rečničku odrednicu sa unosom možemo obrisati funkcijom del.
+
+```python
+del telefonski_imenik["Mini Maus"]
+print(telefonski_imenik)
+```
+
+***
+
+### ZADATAK 3:
+
+Napravite strukturu podataka pod promenljivom petnica, tako da ako ukucate print(petnica["A"]) dobijete spisak seminara na A odeljenju Petnice (ANT, AHL, IST, DIZ, DRH, LIN, PSI), ako ukucate print(petnica["B"]) dobijete spisak seminara na B odeljenju Petnice (BIO, BMD, EBH, HEM, GEO), a ako ukucate print(petnica["C"]) dobijete spisak seminara na C odeljenju petnice (AST, FIZ, MAT, PFE, RAČ, TEH).
+
+***
