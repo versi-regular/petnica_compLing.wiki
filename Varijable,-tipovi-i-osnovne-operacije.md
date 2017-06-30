@@ -67,7 +67,6 @@ Relacioni operatori su:
 
 Isprobajte sledeće:
 ```python
-print(1 == 2)
 print(1458 + 8597 == 10055)
 print(5 + 5 < 6 + 6)
 print(8 + 4 >= 8 + 5)
@@ -86,6 +85,15 @@ z = "Niska je rekla: \"Morate da koristite kosu crtu ako želite da koristite na
 print(x) # print("Ja sam niska.")
 print(y) # print('I ja sam niska.')
 print(z) # print("Niska je rekla: \"Morate da koristite kosu crtu ako želite da koristite navodnike unutar niski.\"")
+```
+
+Dve promenljive koje su niske možemo da spojimo operacijom konkatenacije.
+
+```python
+p = "Prvi program koji smo napisali bio je:"
+q = "Hello world"
+
+r = p + q
 ```
 
 Ako imamo nisku u kojoj skladištimo neku rečenicu, tu nisku možemo da pretvorimo u listu reči od kojih se ona sastoji uz pomoć metode `.split()` na sledeći način:
@@ -124,6 +132,34 @@ Indeksacija u Python-u ima nekoliko specifičnih karakteristika:
 * Brojanje elemenata sa kraja kreće od -1.
 * Ukoliko određujemo početak i kraj indeksacije, krajnji indeks neće biti uključen u rezultat.
 
+***
+
+### ZADATAK 2:
+
+Nakon što iz izdvojimo reči iz nekog teksta, ponekad će nam biti potrebno da izvršimo segmentaciju na morfeme. Jedna moguća segmentacija jeste ovajanje derivacionih sufiksa od tvorbene osnove. Na sledećim primerima, uz pomoć indeksacije dodelite novim promenljivama vrednosti osnova odnosno sufiksa sledećih reči.
+
+```python
+reč1 = "pevač"
+reč2 = "beogradski"
+reć3 = "spavanje"
+```
+
+***
+
+Uz pomoć operatora `in` možemo da proverimo da li se neka niska nalazi unutar neke druge niske.
+
+```python
+x = "loš"
+y = "Miloš"
+z = "dobar"
+
+# ekvivalentni izrazi
+print("loš" in "Miloš")
+print(x in y)
+# ekvivalentni izrazi
+print("dobar" in "Miloš")
+print(z in y)
+```
 
 ### Liste i skupovi
 
