@@ -53,9 +53,9 @@ print(a or b) # print(True or False)
 print(a and not b) # print(True and not False)
 ```
 
-Bulovi se najčešće koriste u uslovima kojima ćemo se baviti kasnije. Uslovi uopšteno imaju formu "*Ako je nešto `True/False`, onda uradi: ...*".
+Bulovi se najčešće koriste u uslovima, kojima ćemo se baviti kasnije. Uslovi uopšteno imaju formu "*Ako je nešto `True/False`, onda uradi: ...*" i pomoću njih možemo da kontrolišemo pod kojim uslovima želimo da se neki segment koda izvrši, odnosno ne izvrši.
 
-Upotrebom relacionih operatora možemo porediti promenljive bilo kog tipa i dobiti vrednost koja je tipa bul.
+Promenljive i vrednosti bilo kog tipa možemo porediti pomoću relacionih operatora i kao rezultat tog poređenja dobiti vrednost koja je tipa bul.
 
 Relacioni operatori su:
 * veće: **>**
@@ -91,14 +91,39 @@ print(z) # print("Niska je rekla: \"Morate da koristite kosu crtu ako želite da
 Ako imamo nisku u kojoj skladištimo neku rečenicu, tu nisku možemo da pretvorimo u listu reči od kojih se ona sastoji uz pomoć metode `.split()` na sledeći način:
 ```python
 rečenica = "Ja sam i dalje niska."
-lista_reči = recenica.split(" ")
+lista_reči = rečenica.split(" ")
 ```
+
+***
+
+### ZADATAK 1:
+
+Na predavanju *Uvod u računarsku lingvistiku* spomenuli smo proces tokenizacije prilikom kojeg neki tekst možemo podeliti na reči, odnosno tokene. Podelite sledeći tekst na njegove tokene. Koje probleme uočavate?
+
+*Milena je sinoć videla Mitra, nežnog, zelenog skakavca ispred stacionara i uzviknula je: "Ju, Mitre, uplašio si me!". Ali Mitar se na to nije obazirao - žustro je skočio u Mileninom pravcu. Videvši to, Milena polete preko dvorišta i polete ka stacionaru brzinom svetlosti. Nažalost, svetlost je brža od automatskog mehanizma za otvaranje vrata. I tako ostade Milenin trag na ulaznim vratima IS Petnica.*
+
+***
 
 Ako želimo neku nisku da podelimo na listu karaktera od kojih se ona sastoji, možemo to uraditi funkcijom `list()` na sledeći način:
 ```python
 niska = "Dokle ću više biti niska!"
 karakteri = list(niska)
 ```
+
+Ako želimo da izdvojimo neki deo niske i od nje načinimo drugu nisku, možemo to uraditi putem indeksacije. Indeksacijom "isecamo" određeni deo niske i time stvaramo novu nisku.
+
+```python
+niska = "Da li je moguće da sam i dalje niska?!"
+jedan_karakter = niska[1]
+nekoliko_karaktera = niska[0:15]
+nekoliko_karaktera_s_kraja = niska[-15:-2]
+```
+
+Indeksacija u Python-u ima nekoliko specifičnih karakteristika:
+* Brojanje elemenata kreće od 0.
+* Brojanje elemenata sa kraja kreće od -1.
+* Ukoliko određujemo početak i kraj indeksacije, krajnji indeks neće biti uključen u rezultat.
+
 
 ### Liste i skupovi
 
@@ -144,7 +169,7 @@ print(lista_niski[0])
 Skupovima nove elemente možemo da dodamo na sledeći način:
 ```python
 print(skup_niski)
-skup_niski.add("plaki")
+skup_niski.add("razumeš")
 ```
 
 ### Rečnici
