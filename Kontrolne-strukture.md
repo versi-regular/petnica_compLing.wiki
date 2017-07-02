@@ -132,7 +132,7 @@ tokeniziraniKorpus = korpus.split(" ")
 for reč in tokeniziraniKorpus:
     # prebacivanje reči u mala slova
     reč = reč.lower()
-    # uklanjanje interpunkcijskih znaka
+    # uklanjanje interpunkcijskih znakova
     reč = reč.strip(",.")
     if reč == "lavica":
         lavica += 1 # lavica = lavica + 1
@@ -167,32 +167,7 @@ print(brojPriloga)
 
  * Koliko različitih priloga ima u Kaćinom korpusu?
 
-4\. Aniko želi da ištampa 10 nasumičnih reči iz korpusa.
-
-```python
-# uvoženje funkcije randint za generisanje nasumičnih brojeva iz određenog raspona
-from random import randint
-
-korpus = "Hej tata, hej mama, hej deda moj, pevajte s nama tu pesmu o njoj. Hej tata, hej mama, hej deda moj, pričajte deci o izreci toj. Bila jednom jedna baba. Nije znala šta da radi. Dosadan joj bio život. Leva ruka, desna ruka! Da li znate šta? Da! Trla baba lan da joj prođe dan, da joj prođe, da joj prođe, da joj prođe dan..."
-
-tokeniziraniKorpus = korpus.split(" ")
-reciBezInterpunkcije = list()
-
-for rec in tokeniziraniKorpus:
-    rec = rec.lower()
-    rec = rec.strip(",...")
-    reciBezInterpunkcije.append(rec)
-
-i = 0
-while i != 10:
-    nasumicniBroj = randint(0, len(reciBezInterpunkcije)-1)
-    rec = reciBezInterpunkcije[nasumicniBroj]
-    print(rec)
-    i += 1
-
-```
-
-5\. Milena želi listu digrama (računajući razmak i znake interpunkcije kao karaktere) koji se javljaju u njenom korpusu.
+4\. Milena želi listu digrama (računajući razmak i znake interpunkcije kao karaktere) koji se javljaju u njenom korpusu.
 ```python
 korpus = "Ovaj korpus sam sastavljala dok je Isidora sedela u kancelariji i puštala pesme benda The National. Pitala me je da li mi se bend sviđa i rekla je da ona misli da je to super muzika za preko dana. Pošto bukvalno više nemam ideja šta da kucam ovde, nastaviću da ispisujem šta se sve nalazi oko mene. Levo od mene su dva tanjira koje je Milena oprala. Deluju čisto. S leve strane računara nalazi se tirkizni lak čije je ime u stvari Green. Nije mi baš najjasnije ko tu ne vidi boje. S desne strane računara nalazi se providni lak, ali je bočica obojena u crno, pa je Tijana zbog toga prošlog seminara mislila da je crn. Nejasni su mi proizvođači lakova. "
 
@@ -208,11 +183,3 @@ print(digrami)
 
 * Kako bi Milena mogla da dobije listu digramskih tipova?
 * Kako bi Milena mogla da izračuna srazmeru tipova naspram tokena digrama (*Type/Token Ratio (TTR)*) njenog korpusa?
-
-___
-
-BONUS: Ispišite tekst pesme Dodole unatrag tako da poslednja rečenica bude prva, a prva poslednja, zatim i da poslednja reč u svakoj rečenici bude prva, a prva reč bude poslednja.
-
-```python
-dodole = "Oj, dodole, mili Bože\noj, dodo, dodole\nNaša doda Boga moli\noj, dodo, dodole\nSitna kiša da zarosi\noj, dodo, dodole\nNaša polja da potopi\noj, dodo, dodole\nI da rodi bel' pšenica\noj, dodo, dodole\nI kukuruz sa dva klasa\noj, dodo, dodole\nŠto molila umolila\noj, dodo, dodole\nSitna kiša zarosila\noj, dodo, dodole\nNaša polja potopila\noj, dodo, dodole\nI rodila bel' pšenica\noj, dodo, dodole\nI kukuruz sa dva klasa\noj, dodo, dodole"
-```
