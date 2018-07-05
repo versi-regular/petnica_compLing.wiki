@@ -2,7 +2,7 @@ Cilj ovog dela je da vas sprovede kroz instalaciju platforme Anaconda. Instalaci
 
 * Kliknite na link koji će vas odvesti na stranicu za skidanje *Anaconda* platforme: https://www.continuum.io/downloads.
 
-* Odaberite jezičak obeležen nazivom operativnog sistema koji koristite.
+* Pri sredini stranice, odaberite jezičak obeležen nazivom operativnog sistema koji koristite.
 
 * Pod naslovom *Python 3.6* kliknite na instaler koji odgovara vašem operativnom sistemu.
 Ukoliko niste sigurni da li je vaš sistem 32-bitni ili 64-bitni:
