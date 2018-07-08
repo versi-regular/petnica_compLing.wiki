@@ -31,9 +31,9 @@ Varijable mogu imati sadržaj različitih tipova. Neki od njih su:
 Tip određene varijable možemo otkriti uz pomoć funkcije `type()` na sledeći način:
 ```python
 x = 3.14
-type(a)
+type(x)
 y = "Ovo će biti niska"
-type(b)
+type(y)
 ```
 
 ## Tipovi
