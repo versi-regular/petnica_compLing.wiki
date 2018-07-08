@@ -14,3 +14,28 @@ fajl = open("naziv_fajla.txt", "r", encoding="utf-8")
 # zatvaranje fajla
 fajl.close()
 ```
+2. pomoću izjave `with` u kombinaciji sa funkcijom `open()` - U ovom slučaju komanda za zatvaranja fajla nije neophodna, međutim, kod koji nešto radi nešto sa sadržajem fajla mora biti uvučen, tako da bude u domenu funkcije za otvaranje fajla.
+
+```python
+# učitavanje fajla
+with open("naziv_fajla.txt", "r", encoding="utf-8") as fajl:
+    # kod koji nešto radi nešto sa sadržajem fajla
+```
+
+Drugi argument funkcije `open()` može biti:
+* "r" - čita fajl
+* "w" - piše u fajl tako što briše pređašnji sadržaj
+* "w+" - piše u fajl tako što dodaje sadržaj nakon poslednje linije već postojećeg sadržaja
+
+Nakon otvaranja fajla, njegov tip je _TextIOWrapper_ i kao takav njegov sadržaj ne možemo ispisati u konzolu pomoću komande `print()`.
+
+Isprobajte sledeće:
+```python
+print(type(fajl))
+print(fajl)
+```
+
+## Učitavanje sadržaja fajla
+
+
+
