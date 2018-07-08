@@ -76,7 +76,7 @@ print(len("kolač") != len("torta"))
 
 ### Niske
 
-Niske su nizovi karaktera. One mogu sadržati jedan ili više karaktera. Python 3.x podržava i karaktere sa dijakriticima i ćirilične karaktere (jej za Python, pošto ovo nije podrazumevano u većini programskih jezika :)).
+Niske su nizovi karaktera. One mogu sadržati jedan ili više karaktera ili biti prazna niska. Python 3.x podržava i karaktere sa dijakriticima i ćirilične karaktere (jej za Python, pošto ovo nije podrazumevano u većini programskih jezika :)).
 
 ```python
 x = "Ja sam niska."
