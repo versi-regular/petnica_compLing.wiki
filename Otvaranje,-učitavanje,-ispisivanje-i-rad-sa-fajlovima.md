@@ -48,7 +48,7 @@ with open("naziv_fajla.txt", "r", encoding="utf-8") as fajl:
 
 ***
 ### ZADATAK 1:
-* Učitajte fajl nusic-svet.txt.
+* Učitajte fajl `nusic-svet.txt`.
 * Ispišite na konzolu sve redove fajla.
 * Ispišite na konzolu sve reči fajla.
 ***
