@@ -50,7 +50,7 @@ print(a and b) # print(True and False)
 print(a or b) # print(True or False)
 
 # redosled operatora je not > and > or
-print(a and not b) # print(True and not False)
+print(a and not b) # print(True and (not False)) == print(True and True) == print(True)
 ```
 
 Bulovi se najčešće koriste u uslovima, kojima ćemo se baviti kasnije. Uslovi uopšteno imaju formu "*Ako je nešto `True/False`, onda uradi: ...*" i pomoću njih možemo da kontrolišemo pod kojim uslovima želimo da se neki segment koda izvrši, odnosno ne izvrši.
