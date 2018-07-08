@@ -46,13 +46,6 @@ with open("naziv_fajla.txt", "r", encoding="utf-8") as fajl:
         print(red)
 ```
 
-***
-### ZADATAK 1:
-* Učitajte fajl `nusic-svet.txt`.
-* Ispišite na konzolu sve redove fajla.
-* Ispišite na konzolu sve reči fajla.
-***
-
 ## Ispisivanje sadržaja u fajl
 
 Za ispisivanje sadržaja u fajl, potrebno ga je otvoriti na jedan od dva načina navedena na početku dokumenta, s tim da je nakon navođenja imena fajla, u funkciji `open()` potrebno dodati argumente `"w"` ili `"w+"` umesto argumenta `"r"`:
@@ -77,3 +70,18 @@ Sadržaj se u fajl može upisati metodom `.write()`. Argument ovog metoda obavez
 ```python
 noviFajl.write("Niska koju želim da sačuvam u fajlu." + "\n")
 ```
+
+***
+### ZADATAK 1:
+* Učitajte fajl `nusic-svet.txt`.
+* Ispišite na konzolu sve redove fajla.
+* Ispišite na konzolu sve reči fajla.
+* Sačuvajte reči fajla kao novi tekst fajl, tako da u svakoj liniji novog fajla bude po jedna reč originalnog teksta.
+***
+### ZADATAK 2:
+Učitajte fajl `korpus_sample.xml`.
+Ispišite na konzolu sve redove fajla.
+Ispišite na konzolu samo redove koji sadrže reči/interpunkciju, leme i morfosintaksička obeležja (redovi koje ne treba da ispišete su oni koji sadrže meta-obeležja za početak i kraj korpusa, paragrafa i rečenica).
+Ispišite na konzolu samo leme u fajlu.
+Napravite rečnik lema sa njihovom frekvencom i sačuvajte ih u novom fajlu.
+Napravite rečnik lema imenica sa njihovom frekvencom i sačuvajte ih u novom fajlu.
