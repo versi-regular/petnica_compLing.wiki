@@ -52,3 +52,27 @@ with open("naziv_fajla.txt", "r", encoding="utf-8") as fajl:
 * Ispišite na konzolu sve redove fajla.
 * Ispišite na konzolu sve reči fajla.
 ***
+
+## Ispisivanje sadržaja u fajl
+
+Za ispisivanje sadržaja u fajl, potrebno ga je otvoriti na jedan od dva načina navedena na početku dokumenta, s tim da je nakon navođenja imena fajla, u funkciji `open()` potrebno dodati argumente `"w"` ili `"w+"` umesto argumenta `"r"`:
+```python
+# otvaranje fajla
+noviFajl = open("naziv_fajla.txt", "w", encoding="utf-8")
+
+# kod koji nešto radi nešto sa sadržajem fajla
+
+# zatvaranje fajla
+fajl.close()
+```
+
+```python
+# otvaranje fajla
+with open("naziv_fajla.txt", "w", encoding="utf-8") as noviFajl:
+    # kod koji nešto radi nešto sa sadržajem fajla
+```
+
+
+Sadržaj se u fajl može upisati metodom `.write()`. Argument ovog metoda obavezno mora biti niska (str).
+
+noviFajl.write("Niska koju želim da sačuvam u fajlu." + "\n")
