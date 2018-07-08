@@ -17,7 +17,7 @@ fajl.close()
 2. pomoću izjave `with` u kombinaciji sa funkcijom `open()` - U ovom slučaju komanda za zatvaranja fajla nije neophodna, međutim, kod koji nešto radi nešto sa sadržajem fajla mora biti uvučen, tako da bude u domenu funkcije za otvaranje fajla.
 
 ```python
-# učitavanje fajla
+# otvaranje fajla
 with open("naziv_fajla.txt", "r", encoding="utf-8") as fajl:
     # kod koji nešto radi nešto sa sadržajem fajla
 ```
@@ -35,7 +35,20 @@ print(type(fajl))
 print(fajl)
 ```
 
-## Učitavanje sadržaja fajla
+## Ispisivanje sadržaja fajla na konzolu
 
+Sadržaj fajla otvoren u programskom kodu možemo ispisati iteracijom kroz njegove redove na sledeći način:
+```python
+# otvaranje fajla
+with open("naziv_fajla.txt", "r", encoding="utf-8") as fajl:
+    # učitavanje sadržaja fajla
+    for red in fajl:
+        print(red)
+```
 
-
+***
+## ZADATAK 1:
+* Učitajte fajl nusic-svet.txt.
+* Ispišite na konzolu sve redove fajla.
+* Ispišite na konzolu sve reči fajla.
+***
