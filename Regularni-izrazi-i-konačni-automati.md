@@ -12,4 +12,16 @@ print("Miloš".endswith("loš"))
 
 Korak dalje u formalizaciji jezičkih obrazaca jesu konačni automati i njihova predstava putem regularnih izraza.
 
+Primeri problema koji se mogu rešiti putem konačnih automata:
+* Pronalaženje i identifikacija datuma u tekstu.
+* Validacija digitalnih formulara (npr. provera da li je format neke mejl adrese validan ili nije).
+* Proveravanje prisutnosti varijabilnih nizova jednim upitom (npr. provera da li je neki niz predlog "sa" u njegovoj realizaciji i kao "s" i kao "sa" i kao "s'".
+
 ## Konačni automati
+
+Bez upotrebe konačnih automata i regularnih izraza, problem kao što je proveravanje prisutnosti varijabilnih nizova mogli bismo rešiti na primer na sledeći način.
+
+```python
+niska = "Došla sam na žurku s Ktulu, ali je to bila loša ideja. Umesto da se druže sa mnom, svi su se igrali s' njom."
+
+```
