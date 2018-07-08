@@ -77,7 +77,7 @@ with open("naziv_fajla.txt", "w", encoding="utf-8") as noviFajl:
 * Sačuvajte reči fajla kao novi tekst fajl, tako da u svakoj liniji novog fajla bude po jedna reč originalnog teksta.
 ***
 ### ZADATAK 2:
-* Učitajte fajl `korpus_sample.xml`.
+* Učitajte fajl `corpus_sample.xml`.
 * Ispišite na konzolu sve redove fajla.
 * Ispišite na konzolu samo redove koji sadrže reči/interpunkciju, leme i morfosintaksička obeležja (redovi koje ne treba da ispišete su oni koji sadrže meta-obeležja za početak i kraj korpusa, paragrafa i rečenica).
 * Ispišite na konzolu samo leme u fajlu.
