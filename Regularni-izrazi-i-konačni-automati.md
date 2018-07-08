@@ -19,9 +19,18 @@ Primeri problema koji se mogu rešiti putem konačnih automata:
 
 ## Konačni automati
 
-Bez upotrebe konačnih automata i regularnih izraza, problem kao što je proveravanje prisutnosti varijabilnih nizova mogli bismo rešiti na primer na sledeći način.
+Bez upotrebe konačnih automata i regularnih izraza, problem kao što je proveravanje prisutnosti varijabilnih nizova mogli bismo rešiti na primer na sledeći način:
 
 ```python
 niska = "Došla sam na žurku s Ktulu, ali je to bila loša ideja. Umesto da se druže sa mnom, svi su se igrali s' njom."
 
+reči = niska.split(" ").lower()
+
+for reč in reči:
+    reč.strip(",").strip(".")
+    if reč=="s" or reč=="s'" or reč =="sa":
+        print("Pronađen predlog:", reč)
+
 ```
+
+Konačnim automatom, ovaj slučaj bismo mogli da predstavimo na sledeći način: 
