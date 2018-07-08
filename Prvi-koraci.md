@@ -46,7 +46,7 @@ Prethodno sačuvani kod možete otvoriti odabirom opcije *File > Open*.
 
 Pored linija koda, u Python-u je moguće kucati komentare koji se neće izvršiti ili pojaviti nakon izvršavanja izvornog koda. Ako za primer uzmemo kod koji ste malo pre kucali i dodamo komentare, nakon izvršavanja izvornog koda (kao što ste to uradili u primeru iznad), neće se videti nikakva razlika.
 
-U tekst editoru, izmenite svoj **.py** fajl dodajući mu komentare, sačuvajte ga, a zatim ga pokrenite pomoću Python-a:
+U tekst editoru, izmenite svoj **.py** fajl dodajući mu komentare, sačuvajte ga, a zatim ga pokrenite:
 ```python
 # Ovo je primer jednolinijskog komentara u Python-u. 
 print("Hello world")
