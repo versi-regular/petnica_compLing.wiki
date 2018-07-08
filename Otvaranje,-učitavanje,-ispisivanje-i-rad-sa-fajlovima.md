@@ -74,5 +74,6 @@ with open("naziv_fajla.txt", "w", encoding="utf-8") as noviFajl:
 
 
 Sadržaj se u fajl može upisati metodom `.write()`. Argument ovog metoda obavezno mora biti niska (str).
-
+```python
 noviFajl.write("Niska koju želim da sačuvam u fajlu." + "\n")
+```
