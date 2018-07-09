@@ -41,7 +41,7 @@ Ovaj konačni automat bismo regularnim izrazom mogli da predstavimo kao: `^s(a|'
 
 ## Specijalni karakteri u regularnim izrazima
 
-* `.` označava bilo koji karakter (npr. `.iba` odgovara rečima _riba_, _kiba_, _šiba_, _tiba_)
+* `.` označava bilo koji karakter (npr. `.iba` odgovara nizovima _riba_, _kiba_, _šiba_, _tiba_ itd.)
 * `?` označava da je karakter pre ovog simbola opcionalan (npr. `ka?o` odgovara i _kao_ i _ko_)
 
 Kvantifikatori:
@@ -54,6 +54,15 @@ Grupe:
 
 Alternacija:
 * `|`
+
+***
+### ZADATAK 1:
+
+Kojim nizovima odgovaraju sledeći regularni izrazi:
+* `a(bc)+d`
+* `a(bc)*d`
+* `a(bc){1,2}d`
+***
 
 Graničnici:
 * `^` označava početak niske
@@ -68,3 +77,5 @@ Unapred definisane klase karaktera:
 Escape:
 * `\` 
 * 'sirovi' regularni izraz `r"\\section\s"`
+
+
