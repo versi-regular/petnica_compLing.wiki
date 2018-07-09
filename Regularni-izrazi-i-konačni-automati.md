@@ -41,8 +41,8 @@ Ovaj konačni automat bismo regularnim izrazom mogli da predstavimo kao: `^s(a|'
 
 ## Specijalni karakteri u regularnim izrazima
 
-`.` označava bilo koji karakter (npr. `.iba` odgovara rečima _riba_, _kiba_, _šiba_, _tiba_)
-`?` označava da je karakter pre ovog simbola opcionalan (npr. ka?o odgovara i _kao_ i _ko_)
-`+` označava da se karakter koji mu prethodi može javiti jednom ili više puta
-`*` označava da se karakter koji mu prethodi može javiti jednom ili više puta ili nijednom
-`{min,max}` _min_ i _max_ predstavljaju brojeve koji određuju broj javljanja od minimalno do maksimalno puta karaktera koji prethodi
+* `.` označava bilo koji karakter (npr. `.iba` odgovara rečima _riba_, _kiba_, _šiba_, _tiba_)
+* `?` označava da je karakter pre ovog simbola opcionalan (npr. ka?o odgovara i _kao_ i _ko_)
+* `+` označava da se karakter koji mu prethodi može javiti jednom ili više puta
+* `*` označava da se karakter koji mu prethodi može javiti jednom ili više puta ili nijednom
+* `{min,max}` _min_ i _max_ predstavljaju brojeve koji određuju broj javljanja od minimalno do maksimalno puta karaktera koji prethodi
