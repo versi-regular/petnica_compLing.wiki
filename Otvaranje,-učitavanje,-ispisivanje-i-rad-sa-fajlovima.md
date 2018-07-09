@@ -49,7 +49,7 @@ with open("naziv_fajla.txt", "r", encoding="utf-8") as fajl:
 
 ## Ispisivanje sadržaja u fajl
 
-Za ispisivanje sadržaja u fajl, potrebno ga je otvoriti na jedan od dva načina navedena na početku dokumenta, s tim da je nakon navođenja imena fajla, u funkciji `open()` potrebno dodati argumente `"w"` ili `"w+"` umesto argumenta `"r"`. 
+Za ispisivanje sadržaja u fajl, potrebno ga je otvoriti na jedan od dva načina navedena na početku dokumenta, s tim da je nakon navođenja imena fajla, u funkciji `open()` potrebno dodati argumente `"w"` ili `"w+"` ili `a+` umesto argumenta `"r"`. 
 Sadržaj se u fajl može upisati metodom `.write()`. Argument ovog metoda obavezno mora biti niska (str). Metod `.write()` funkcioniše za pisanje fajlova kao što funkcija `print()` funkcioniše za ispisivanje u konzoli.
 
 ```python
