@@ -24,8 +24,9 @@ with open("naziv_fajla.txt", "r", encoding="utf-8") as fajl:
 
 Drugi argument funkcije `open()` može biti:
 * "r" - čita fajl
-* "w" - piše u fajl tako što briše pređašnji sadržaj
-* "w+" - piše u fajl tako što dodaje sadržaj nakon poslednje linije već postojećeg sadržaja
+* "w" - piše u fajl
+* "w+" - čita i piše u fajl
+* "a+" - piše u fajl tako što dodaje sadržaj nakon poslednje linije već postojećeg sadržaja
 
 Nakon otvaranja fajla, njegov tip je _TextIOWrapper_ i kao takav njegov sadržaj ne možemo ispisati u konzolu pomoću komande `print()`.
 
