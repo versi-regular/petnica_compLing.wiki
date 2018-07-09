@@ -69,6 +69,19 @@ Graničnici:
 * `^` označava početak niske
 * `$` označava kraj niske
 
+***
+### ZADATAK 2:
+
+Kojem/kojima od nizova (1-3) odgovaraju regularni izrazi (a-d)?
+1. foobar
+2. foo
+3. bar
+
+* a. `foo$`
+* b. `^foo`
+* c. `bar$`
+* d. `^bar$`
+***
 
 Unapred definisane klase karaktera:
 * `\d` označava `[0-9]` iliti bilo koji broj
