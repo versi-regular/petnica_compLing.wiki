@@ -10,3 +10,4 @@ Cilj vežbi je da vas upozna sa nekim od osnovnih alata i programerskim veština
 2. [Prvi koraci](https://github.com/versi-regular/petnica_compLing/wiki/Prvi-koraci)
 3. [Varijable, tipovi i osnovne operacije](https://github.com/versi-regular/petnica_compLing/wiki/Varijable,-tipovi-i-osnovne-operacije)
 4. [Kontrolne strukture](https://github.com/versi-regular/petnica_compLing/wiki/Kontrolne-strukture)
+5. [Otvaranje, učitavanje, ispisivanje i rad sa fajlovima](https://github.com/versi-regular/petnica_compLing/wiki/Otvaranje,-u%C4%8Ditavanje,-ispisivanje-i-rad-sa-fajlovima)
