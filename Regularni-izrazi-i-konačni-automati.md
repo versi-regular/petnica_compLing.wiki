@@ -50,19 +50,20 @@ Kvantifikatori:
 * `{min,max}` _min_ i _max_ predstavljaju brojeve koji određuju broj javljanja od minimalno do maksimalno puta karaktera koji prethodi
 
 Grupe:
-* `()` 
-
-Alternacija:
-* `|`
+* `()` označava grupu karaktera na koju se neki simbol odnosi
 
 ***
 ### ZADATAK 1:
 
-Kojim nizovima odgovaraju sledeći regularni izrazi:
+Kojim nizovima odgovaraju sledeći regularni izrazi?
 * `a(bc)+d`
 * `a(bc)*d`
 * `a(bc){1,2}d`
 ***
+
+Alternacija:
+* `|` označava da se neka od opcija koje ove simbol razdvaja mora javiti (npr. `(a|e|i|o|u)` označava da se mora javiti neki samoglasnik)
+* `[]` skraćeni zapis alternacija između članova od jednog karaktera (npr. [aeiou])
 
 Graničnici:
 * `^` označava početak niske
