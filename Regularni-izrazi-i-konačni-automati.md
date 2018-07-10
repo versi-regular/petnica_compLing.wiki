@@ -100,3 +100,17 @@ Escape:
 * `\` možemo koristiti ako želimo da označimo da neki karakter ne želimo da tretiramo kao specijalan (npr. `\*` ako želimo da u izrazu stoji simbol _*_)
 * 'sirovi' regularni izraz `r"\\section\n"` možemo koristiti ako želimo da koristimo regularni izraz za neki karakter koji sam po sebi sadrži kosu crtu (npr. `\n`)
 
+***
+### ZADATAK 3:
+Napišite regularni izraz za proveru da li je neki niz datum u formatima prihvatljivim u srpskom jeziku.
+
+***
+### ZADATAK 4:
+Napišite regularni izraz za proveru da li je neki niz mejl adresa.
+
+Imajte na umu da mejl adrese:
+* moraju da sadrže simbol @
+* sadrže lokalni deo (pre @) i domenski deo (nakon @) završavaju se niskom koja označava domen koji sadrži barem jednu .
+* mogu sadržati simbole - i ., s tim da - ne može stajati direktno pored simbola . ili @ i dva simbola . ne smeju stajati jedan do drugog
+
+***
