@@ -119,3 +119,5 @@ Imajte na umu da mejl adrese:
 * mogu sadržati simbole - i ., s tim da - ne može stajati direktno pored simbola . ili @ i dva simbola . ne smeju stajati jedan do drugog
 
 ***
+
+## Regularni izrazi u Python-u
