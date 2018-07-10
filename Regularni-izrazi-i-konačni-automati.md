@@ -42,23 +42,28 @@ Ovaj konačni automat bismo regularnim izrazom mogli da predstavimo kao: `^s(a|'
 ## Specijalni karakteri u regularnim izrazima
 
 * `.` označava bilo koji karakter (npr. `.iba` odgovara nizovima _riba_, _kiba_, _šiba_, _tiba_ itd.)
-* `?` označava da je karakter pre ovog simbola opcionalan (npr. `ka?o` odgovara i _kao_ i _ko_)
+* `?` označava da je karakter ili grupa pre ovog simbola opcionalna (npr. `ka?o` odgovara i _kao_ i _ko_)
 
 Kvantifikatori:
-* `+` označava da se karakter koji mu prethodi može javiti jednom ili više puta
-* `*` označava da se karakter koji mu prethodi može javiti jednom ili više puta ili nijednom
-* `{min,max}` _min_ i _max_ predstavljaju brojeve koji određuju broj javljanja od minimalno do maksimalno puta karaktera koji prethodi
+* `+` označava da se karakter ili grupa koja mu prethodi može javiti jednom ili više puta (npr. `ćao+` odgovara nizovima _ćao_, _ćaoo_, pa i _ćaoooooooo_)
+* `*` označava da se karakter ili grupa koja mu prethodi može javiti jednom ili više puta ili nijednom (npr. `ćao*` odgovara nizovima _ća_, _ćao_, _ćaoo_, pa i _ćaoooooooo_)
+* `{min,max}` _min_ i _max_ predstavljaju brojeve koji određuju broj javljanja od minimalno do maksimalno puta karaktera ili grupe koja prethodi (npr. `gr{1,3}` označava nizove _gr_, _grr_ i _grrr_)
 
 Grupe:
-* `()` označava grupu karaktera na koju se neki simbol odnosi
+* `()` označava grupu karaktera na koju se neki simbol odnosi (npr. u izrazu `(pa){1,3}ranoja` se `{min,max}` kvantifikator odnosi na digraf _pa_ i odgovara nizovima _paranoja_, _paparanoja_ i _papaparanoja_)
 
 ***
 ### ZADATAK 1:
 
 Kojim nizovima odgovaraju sledeći regularni izrazi?
+* `ab+c`
+* `ab*c`
+* `ab{3,5}c`
 * `a(bc)+d`
 * `a(bc)*d`
 * `a(bc){1,2}d`
+* a(bc(de)*)+d
+* a(bc(de)+)*d
 ***
 
 Alternacija:
@@ -84,12 +89,14 @@ Kojem/kojima od nizova (1-3) odgovaraju regularni izrazi (a-d)?
 ***
 
 Unapred definisane klase karaktera:
+* `[a-z]`, `[a-f]` klasa ili pod-klasa engleskih slovnih karaktera
+* `[0-9]` klasa numeričkih karaktera
+* `[^0-9]` negacija klase karaktera
 * `\d` označava `[0-9]` iliti bilo koji broj
 * `\s` označava `[\t\n\r\f\v]`iliti bilo koji karakter koji obeležava prazan prostor
 * `\w` označava `[a-zA-Z0-9_]` iliti bilo koji alfanumerički karakter
 
 Escape:
-* `\` 
-* 'sirovi' regularni izraz `r"\\section\s"`
-
+* `\` možemo koristiti ako želimo da označimo da neki karakter ne želimo da tretiramo kao specijalan (npr. `\*` ako želimo da u izrazu stoji simbol _*_)
+* 'sirovi' regularni izraz `r"\\section\n"` možemo koristiti ako želimo da koristimo regularni izraz za neki karakter koji sam po sebi sadrži kosu crtu (npr. `\n`)
 
