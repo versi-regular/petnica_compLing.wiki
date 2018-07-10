@@ -62,8 +62,8 @@ Kojim nizovima odgovaraju sledeći regularni izrazi?
 * `a(bc)+d`
 * `a(bc)*d`
 * `a(bc){1,2}d`
-* a(bc(de)*)+d
-* a(bc(de)+)*d
+* `a(bc(de)*)+d`
+* `a(bc(de)+)*d`
 ***
 
 Alternacija:
