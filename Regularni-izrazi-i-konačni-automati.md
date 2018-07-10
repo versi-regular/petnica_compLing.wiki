@@ -51,7 +51,7 @@ Kvantifikatori:
 * `{min,max}` _min_ i _max_ predstavljaju brojeve koji određuju broj javljanja od minimalno do maksimalno puta karaktera ili grupe koja prethodi (npr. `gr{1,3}` označava nizove _gr_, _grr_ i _grrr_)
 
 Grupe:
-* `()` označava grupu karaktera na koju se neki simbol odnosi (npr. u izrazu `(pa){1,3}ranoja` se `{min,max}` kvantifikator odnosi na digraf _pa_ i odgovara nizovima _paranoja_, _paparanoja_ i _papaparanoja_)
+* `[]` označava grupu karaktera na koju se neki simbol odnosi (npr. u izrazu `[pa]{1,3}ranoja` se `{min,max}` kvantifikator odnosi na digraf _pa_ i odgovara nizovima _paranoja_, _paparanoja_ i _papaparanoja_)
 
 ***
 ### ZADATAK 1:
@@ -60,11 +60,11 @@ Kojim nizovima odgovaraju sledeći regularni izrazi?
 * `ab+c`
 * `ab*c`
 * `ab{3,5}c`
-* `a(bc)+d`
-* `a(bc)*d`
-* `a(bc){1,2}d`
-* `a(bc(de)*)+d`
-* `a(bc(de)+)*d`
+* `a[bc]+d`
+* `a[bc]*d`
+* `a[bc]{1,2}d`
+* `a[bc[de]*]+d`
+* `a[bc[de]+]*d`
 ***
 
 Alternacija:
