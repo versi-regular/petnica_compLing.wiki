@@ -68,8 +68,7 @@ Kojim nizovima odgovaraju sledeći regularni izrazi?
 ***
 
 Alternacija:
-* `|` označava da se neka od opcija koje ove simbol razdvaja mora javiti (npr. `(a|e|i|o|u)` označava da se mora javiti neki samoglasnik)
-* `[]` skraćeni zapis alternacija između članova od jednog karaktera (npr. `[aeiou]`)
+* `|` označava da se neka od opcija koje ove simbol razdvaja mora javiti (npr. `[a|e|i|o|u]` označava da se mora javiti neki samoglasnik) a između članova od jednog karaktera, simbol `|` se može izostaviti (npr. `[aeiou]`)
 
 Graničnici:
 * `^` označava početak niske
