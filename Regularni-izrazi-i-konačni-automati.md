@@ -102,10 +102,14 @@ Escape:
 
 ***
 ### ZADATAK 3:
-Napišite regularni izraz za proveru da li je neki niz datum u formatima prihvatljivim u srpskom jeziku.
+Napišite regularni izraz za proveru da li je neki niz prezime koje se završava na *-ić*.
 
 ***
 ### ZADATAK 4:
+Napišite regularni izraz za proveru da li je neki niz datum u formatima prihvatljivim u srpskom jeziku.
+
+***
+### ZADATAK 5:
 Napišite regularni izraz za proveru da li je neki niz mejl adresa.
 
 Imajte na umu da mejl adrese:
