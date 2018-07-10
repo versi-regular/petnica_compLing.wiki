@@ -13,8 +13,9 @@ print("Miloš".endswith("loš"))
 Korak dalje u formalizaciji jezičkih obrazaca jesu konačni automati i njihova predstava putem regularnih izraza.
 
 Primeri problema koji se mogu rešiti putem konačnih automata:
-* Pronalaženje i identifikacija datuma u tekstu.
-* Validacija digitalnih formulara (npr. provera da li je format neke mejl adrese validan ili nije).
+* Pronalaženje i identifikacija nizova u tekstu (npr. identifikacija datuma, skraćenica, itd.)
+* Transformacija teksta po nekom pravilu (npr. zamena nekog prefiksa, infiksa ili sufiksa nekim drugim)
+* Validacija nizova (npr. provera da li je format neke mejl adrese, datuma ili drugog izraza određene strukture validan ili nije)
 * Proveravanje prisutnosti varijabilnih nizova jednim upitom (npr. provera da li je neki niz predlog "sa" u njegovoj realizaciji i kao "s" i kao "sa" i kao "s'".
 
 ## Konačni automati
