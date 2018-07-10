@@ -121,3 +121,19 @@ Imajte na umu da mejl adrese:
 ***
 
 ## Regularni izrazi u Python-u
+
+```python
+import re
+
+pronađi = re.search(regularni_izraz, "tekst-za-proveru")
+
+if pronađi == True:
+    # kod koji se izvršava ako je pronađen niz koji odgovara regularnom izrazu
+else:
+    # kod koji se izvršava ako nije pronađen niz koji odgovara regularnom izrazu
+
+```
+
+```python
+print(pronađi.group())
+```
