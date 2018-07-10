@@ -38,7 +38,7 @@ Konačnim automatom, ovaj slučaj bismo mogli da predstavimo na sledeći način:
 
 ![sa](https://github.com/versi-regular/petnica_compLing/blob/master/img/ka_sa.png)
 
-Ovaj konačni automat bismo regularnim izrazom mogli da predstavimo kao: `^s(a|')?$`
+Ovaj konačni automat bismo regularnim izrazom mogli da predstavimo kao: `s[a']?`
 
 ## Specijalni karakteri u regularnim izrazima
 
