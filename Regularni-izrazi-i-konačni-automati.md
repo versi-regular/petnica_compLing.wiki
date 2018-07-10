@@ -115,7 +115,7 @@ Napišite regularni izraz za proveru da li je neki niz mejl adresa.
 Imajte na umu da mejl adrese:
 * moraju da sadrže simbol @
 * sadrže lokalni deo (pre @) i domenski deo (nakon @) završavaju se niskom koja označava domen koji sadrži barem jednu .
-* mogu sadržati simbole - i ., s tim da - ne može stajati direktno pored simbola . ili @ i dva simbola . ne smeju stajati jedan do drugog
+* mogu sadržati simbole - i . i _, s tim da - i _ ne mogu stajati direktno pored simbola . ili @ i dva simbola . ne smeju stajati jedan do drugog i mejl adresa se ne može završiti na .
 
 ***
 
