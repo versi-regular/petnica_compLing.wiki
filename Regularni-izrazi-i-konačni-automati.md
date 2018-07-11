@@ -157,7 +157,7 @@ else:
 ```
 
 ***
-ZADATAK 6:
+### ZADATAK 6:
 
 Učitajte fajl `corpus_sample.xml`. Upotrebom regularnih izraza, pronađite glagole u perfektu i aoristu. Na konzolu ispišite redove u kojima su pronađeni glagoli.
  
@@ -177,7 +177,7 @@ else:
 ```
 
 ***
-ZADATAK 7:
+### ZADATAK 7:
 
 Napišite regularni izraz koji će identifikovati lična imena u tekstu i funkcijom `re.findall` pronađite i ispišite na konzolu sva lična imena sa prezimenima.
 
