@@ -197,7 +197,7 @@ if podeljeno:
 else:
     print("Ništa ne odgovara traženom izrazu.")
 ```
-
+***
 ### ZADATAK 8:
 
 Upotrebom regularnog izraza, podelite sledeći unos iz engleskog korpusa na listu koja kao svoje elemente sadrži nisku koju čine reč i obeležje vrste reči, zatim regularnim izrazom podelite te niske na na listu koju čine reč i obeležje vrste reči kao njeni elementi i ispišite liste na konzolu.
