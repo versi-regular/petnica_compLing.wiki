@@ -102,14 +102,17 @@ Escape:
 
 ***
 ### ZADATAK 3:
+
 Napišite regularni izraz za proveru da li je neki niz prezime koje se završava na *-ić*.
 
 ***
 ### ZADATAK 4:
+
 Napišite regularni izraz za proveru da li je neki niz datum u formatima prihvatljivim u srpskom jeziku.
 
 ***
 ### ZADATAK 5:
+
 Napišite regularni izraz za proveru da li je neki niz mejl adresa.
 
 Imajte na umu da mejl adrese:
@@ -120,3 +123,66 @@ Imajte na umu da mejl adrese:
 ***
 
 [Ukrštene reči sa regularnim izrazima](https://regexcrossword.com/)
+
+## Regularni izrazi u Python-u
+
+Sa regularnim izrazima u Python-u možemo da radimo uz pomoć biblioteke `re`, tako što ćemo je prvo uvesti na sledeći način:
+
+```python
+import re
+```
+
+Nakon toga, imamo nekoliko opcija da regularnim izrazom potražimo neki niz ili nizove u tekstu u zavisnosti od našeg cilja.
+
+Funkcijom `re.match()` proveravamo da li regularnom izrazu odgovara neki niz *na početku niske*.
+
+```python
+pronađeno = re.match("regularni izraz", "tekst")
+
+if pronađeno:
+    print(pronađeno.group())
+else:
+    print("Ništa ne odgovara traženom izrazu.")
+```
+
+Funkcijom `re.search()` proveravamo da li regularnom izrazu odgovara neki niz na bilo kojoj poziciji u niski.
+
+```python
+pronađeno = re.search("regularni izraz", "tekst")
+
+if pronađeno:
+    print(pronađeno.group())
+else:
+    print("Ništa ne odgovara traženom izrazu.")
+```
+
+***
+ZADATAK 6:
+
+Učitajte fajl `corpus_sample.xml`. Upotrebom regularnih izraza, pronađite glagole u perfektu i aoristu. Na konzolu ispišite redove u kojima su pronađeni glagoli.
+ 
+HINT: Oznaka za perfekat je treći karakter "p" u obeležju vrste reči, a oznaka za aorist je teći karakter "a" u obeležju vrste reči.
+
+***
+
+Ukoliko želimo da nađemo sve moguće pod-niske u nekom tekstu koje odgovaraju datom regularnom izrazu, možemo iskoristiti funkciju `re.findall()`.
+
+```python
+pronađeno = re.findall("regularni izraz", "tekst")
+
+if pronađeno:
+    print(pronađeno)
+else:
+    print("Ništa ne odgovara traženom izrazu.")
+```
+
+***
+ZADATAK 7:
+
+Napišite regularni izraz koji će identifikovati lična imena u tekstu i funkcijom `re.findall` pronađite i ispišite na konzolu sva lična imena sa prezimenima.
+
+```python
+tekst = "Rukovodilac seminara lingvistike Miloš Košprdić, naveo je imena svojih mlađih saradnika. Među prisutnima na letnjem seminaru, bili su: Isidora Dekić, Jovana Ružić, Tijana Radović, Milan Ninković i Milena Milić."
+```
+
+***
