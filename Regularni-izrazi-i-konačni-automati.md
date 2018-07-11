@@ -186,3 +186,25 @@ tekst = "Rukovodilac seminara lingvistike Miloš Košprdić, naveo je imena svoj
 ```
 
 ***
+
+Regularne izraze takođe možemo da iskoristimo da neki niz podelimo na određenoj tački funkcijom `re.split()`.
+
+```python
+podeljeno = re.split("regularni izraz", "tekst")
+
+if podeljeno:
+    print(podeljeno)
+else:
+    print("Ništa ne odgovara traženom izrazu.")
+```
+
+### ZADATAK 8:
+
+Upotrebom regularnog izraza, podelite sledeći unos iz engleskog korpusa na listu koja kao svoje elemente sadrži nisku koju čine reč i obeležje vrste reči, zatim regularnim izrazom podelite te niske na na listu koju čine reč i obeležje vrste reči kao njeni elementi i ispišite liste na konzolu.
+
+```python
+korpus = "Pierre/NNP Vinken/NNP ,/, 61/CD years/NNS old/JJ ,/, will/MD join/VB the/DT board/NN as/IN a/DT nonexecutive/JJ director/NN Nov./NNP 29/CD ./."
+
+```
+
+***
