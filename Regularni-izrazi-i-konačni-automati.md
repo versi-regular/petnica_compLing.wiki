@@ -211,7 +211,7 @@ korpus = "Pierre/NNP Vinken/NNP ,/, 61/CD years/NNS old/JJ ,/, will/MD join/VB t
 
 Ponekad nam je potrebno da neki izraz podelimo po graničniku koji odredimo, a da taj graničnik i dalje ostane deo podeljene niske. Za to možemo koristiti operaciju koja se naziva *lookahead*.
 
-Lookahead nam može koristiti na primer, ako želimo tekst da podelimo na rečenice. Rečenice karakterišu tačka za kojom sledi razmak, zatim neki niz koji počinje velikim slovom. Ukoliko bismo regularni izraz formulisali kao `r'\.\s[A-ZČĆĐŠŽ]'`, podelom niza na članove bismo ostali i bez početnog velikog slova naredne rečenice. Operatorom za lookahead `?=` u zagradama možemo ovaj problem rešiti sledećim izrazom `r'\.(?=\s[A-ZČĆĐŠŽ])'`
+Lookahead nam može koristiti na primer, ako želimo tekst da podelimo na rečenice. Rečenice karakterišu tačka za kojom sledi razmak, zatim neki niz koji počinje velikim slovom. Ukoliko bismo regularni izraz formulisali kao `r'\.\s[A-ZČĆĐŠŽ]'`, podelom niza na članove bismo ostali i bez početnog velikog slova naredne rečenice. Operatorom za lookahead `(?= )` u zagradama možemo ovaj problem rešiti sledećim izrazom `r'\.(?=\s[A-ZČĆĐŠŽ])'`
 
 ```python
 podeljeno = re.split(r'\.(?=\s[A-ZČĆĐŠŽ])', "Bio jednom jedan kurs iz programskog jezika Python. Na njemu smo radili npr. regularne izraze i konačne automate. Čini nam se da bi oni mogli biti kul.")
@@ -221,3 +221,12 @@ if podeljeno:
 else:
     print("Ništa ne odgovara traženom izrazu.")
 ```
+
+Lookahead može biti pozitivan - kada želimo da neki niz prethodi ciljanom nizu kao u primeru iznad - ili negativan - kada želimo da odredimo da neki niz ne sme da prethodi ciljanom nizu. Oznaka za negativni lookahead je `(?! )`.
+
+Paralelno operatoru lookahead postoji i operator *lookbehind* koji služi da odredi da neki niz ne sme da prethodi ciljanom nizu. On takođe može biti pozitivan `(?<= )` ili negativan `(?<! )`.
+
+***
+###ZADATAK 9:
+
+***
