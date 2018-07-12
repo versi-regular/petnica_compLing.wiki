@@ -225,3 +225,13 @@ else:
 Lookahead može biti pozitivan - kada želimo da neki niz prethodi ciljanom nizu kao u primeru iznad - ili negativan - kada želimo da odredimo da neki niz ne sme da prethodi ciljanom nizu. Oznaka za negativni lookahead je `(?! )`.
 
 Paralelno operatoru lookahead postoji i operator *lookbehind* koji služi da odredi da neki niz ne sme da prethodi ciljanom nizu. On takođe može biti pozitivan `(?<= )` ili negativan `(?<! )`.
+
+***
+### ZADATAK 9:
+
+* Učitajte fajl `pos-oneline.txt` koji sadrži deo korpusa engleskog jezika koji je anotiran sa vrstama reči.
+* Odredite koje oznake za vrste reči se koriste za obeležavanje elemenata imeničkih fraza (npr. determinator, imenice, lična imena, pridevi).
+* Upotrebom regularnog izraza i funkcije `re.findall()` pronađite sve imeničke fraze u korpusu.
+* U novom fajlu sačuvajte anotirane imeničke fraze tako da u svakom redu bude po jedna fraza sa anotiranim rečima.
+
+***
