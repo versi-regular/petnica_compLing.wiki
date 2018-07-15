@@ -2,14 +2,29 @@ Funkcije služe za grupisanje niza instrukcija koje se ponovljeno koriste ili č
 
 ## Definisanje funkcija u Python-u
 
-Funkcije u Python-u se sastoje of četiri ključna dela:
-1. ključne reči `def` za uspostavljanje funkcije za kojom sledi ime funkcije
-2. parametara funkcije koji slede u zagradi nakon imena funkcije i za njima sledi dvotačka
-3. izraza koji se izvršavaju kada se funkcija pozove
-4. izjave `return` kojom se iz funkcije vraća neka informacija nakon izvršenih izraza
+Funkcije u Pythonu definišemo uz pomoć ključne reči `def` za uspostavljanje funkcije za kojom sledi ime funkcije. Izrazi koji se izvršavaju u okviru funkcije nalaziće se uvučeni u odnosu na red koji sadrži ovu ključnu reč.
 
 ```python
-def ime_funkcije(parametar1, parametar2):
-    rezultat = parametar1 + parametar2
-    return rezultat
+def hello():
+    print("Hello world!")
 ```
+
+Samom definicijom funkcije mi samo određujemo šta je ona, a da bi se kod koji se nalazi u okviru funkcije izvršio, moramo da pozovemo funkciju.
+
+```python
+hello()
+```
+
+Osobina funkcija je da one mogu primiti parametre koji slede u zagradi nakon imena funkcije. Uz pomoć parametara možemo prilikom poziva funkcije odrediti vrednosti tih parametara i primeniti ih na datu funkciju.
+
+```python
+# definisanje funkcije
+def hello(ime):
+    print("Hello " + ime + "!")
+
+#pozivanje funkcije
+hello("Aniko")
+```
+
+## Izjava `return`
+
