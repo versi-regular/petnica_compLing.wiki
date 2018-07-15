@@ -23,8 +23,21 @@ def hello(ime):
     print("Hello " + ime + "!")
 
 #pozivanje funkcije
-hello("Aniko")
+hello("world")
+hello("stranger")
 ```
 
 ## Izjava `return`
 
+Umesto funkcije `print` u funkcijama se često koristi i ključna reč `return` za povrat informacije izvršenjem date funkcije bez ispisivanja rezultata na konzolu.
+
+```python
+# definisanje funkcije
+def hello(ime):
+    return("Hello " + ime + "!")
+
+#pozivanje funkcije
+hello("world")
+hello("stranger")
+
+```
