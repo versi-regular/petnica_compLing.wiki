@@ -30,7 +30,7 @@ Umesto funkcije `print` kojom neki sadržaj ispisujemo na konzoli, u funkcijama 
 ```python
 def hello(ime):
     '''Ispisuje pozdrav na konzolu'''
-    return("Hello " + ime + "!")
+    return "Hello " + ime + "!"
 
 hello("world")
 ```
@@ -40,7 +40,7 @@ Pozivom funkcije koja sadrži izraz `return` na konzoli se neće pojaviti ništa
 ```python
 def hello(ime):
     '''Ispisuje pozdrav na konzolu'''
-    return("Hello " + ime + "!")
+    return "Hello " + ime + "!" 
 
 temp = hello("sunshine")
 temp = "Good morning" + temp[5:]
