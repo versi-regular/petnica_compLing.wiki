@@ -130,3 +130,19 @@ print(neka_lista)
 ```
 
 ## Rekurzija
+
+Funkcije u Python-u imaju sposobnost rekurzije. Unutar funkcije možemo pozvati nju samu. Na prime, faktorijal nekog broja možemo generisati putem rekurzije na sledeći način:
+
+```python
+def faktorijal(n):
+    if n == 1:
+        return 1
+    else:
+        print("n je sada:", n)
+        print("Pozivam faktorijal od n-1 =", n-1)
+        rezultat = n * faktorijal(n-1)
+        return rezultat
+    
+print(faktorijal(5))
+
+```
