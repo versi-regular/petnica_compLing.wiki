@@ -68,9 +68,9 @@ print(da_li_je_mlađi_saradnik("Jovana"))
 Napišite funkciju koja prepoznaje palindrome koja će za sledeće pozive funkcije dati vrednosti naznačene u komentaru.
 
 ```python
-print(da_li_je_palindrom("ANA VOLI MILOVANA"))
+print(da_li_je_palindrom("potop"))
 # >>> True
-print(da_li_je_palindrom("MILOVAN VOLI ANU"))
+print(da_li_je_palindrom("kajmak"))
 # >>> False
 ```
 
