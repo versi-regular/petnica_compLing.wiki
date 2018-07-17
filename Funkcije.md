@@ -146,3 +146,19 @@ def faktorijal(n):
 print(faktorijal(5))
 
 ```
+
+***
+### ZADATAK 3:
+
+Jedan od najčešćih primera rekurzije u jeziku jesu predloško-padežne konstrukcije. Napišite rekurzivnu funkciju koja će od elemenataa liste imenica u genitivu jednine generisati niz povezan predlogom *na*.
+
+```python
+def pp(lista):
+    # prostor za vaš kod
+
+print(pp(["knjizi", "stalku", "stolu", "podu", "zemlji"]))
+# >>> na knjizi na stalku na stolu na podu na zemlji
+
+```
+
+***
