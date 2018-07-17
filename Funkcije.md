@@ -74,4 +74,6 @@ print(da_li_je_palindrom("MILOVAN VOLI ANU"))
 # >>> False
 ```
 
+HINT: Razmislite o upotrebi indeksacije niski i funkcija `len()` i `range()`. (Podsetnik o indeksaciji niski.)[https://forum.freecodecamp.org/t/python-slice-start-stop-step/19202]
+
 ***
