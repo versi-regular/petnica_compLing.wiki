@@ -5,3 +5,4 @@
 4. [Kontrolne strukture](https://github.com/versi-regular/petnica_compLing/wiki/Kontrolne-strukture)
 5. [Rad sa fajlovima](https://github.com/versi-regular/petnica_compLing/wiki/Otvaranje,-u%C4%8Ditavanje,-ispisivanje-i-rad-sa-fajlovima)
 6. [Regularni izrazi i konačni automati](https://github.com/versi-regular/petnica_compLing/wiki/Regularni-izrazi-i-kona%C4%8Dni-automati)
+7. [Funkcije](https://github.com/versi-regular/petnica_compLing/wiki/Funkcije)
