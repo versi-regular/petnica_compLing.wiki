@@ -131,26 +131,26 @@ print(neka_lista)
 
 ## Rekurzija
 
-Funkcije u Python-u imaju sposobnost rekurzije. Unutar funkcije možemo pozvati nju samu. Na prime, faktorijal nekog broja možemo generisati putem rekurzije na sledeći način:
+Funkcije u Python-u imaju sposobnost rekurzije. Unutar funkcije možemo pozvati nju samu. Na prime, faktorijel nekog broja možemo generisati putem rekurzije na sledeći način:
 
 ```python
-def faktorijal(n):
+def faktorijel(n):
     if n == 1:
         return 1
     else:
         print("n je sada:", n)
-        print("Pozivam faktorijal od n-1 =", n-1)
-        rezultat = n * faktorijal(n-1)
+        print("Pozivam faktorijel od n-1 =", n-1)
+        rezultat = n * faktorijel(n-1)
         return rezultat
     
-print(faktorijal(5))
+print(faktorijel(5))
 
 ```
 
 ***
 ### ZADATAK 3:
 
-Jedan od najčešćih primera rekurzije u jeziku jesu predloško-padežne konstrukcije. Napišite rekurzivnu funkciju koja će od elemenataa liste imenica u genitivu jednine generisati niz povezan predlogom *na*.
+Jedan od najčešćih primera rekurzije u jeziku jesu predloško-padežne konstrukcije. Napišite rekurzivnu funkciju koja će od elemenata liste imenica u genitivu jednine generisati niz povezan predlogom *na*.
 
 ```python
 def pp(lista):
