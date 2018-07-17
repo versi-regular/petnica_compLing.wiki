@@ -131,7 +131,7 @@ print(neka_lista)
 
 ## Rekurzija
 
-Funkcije u Python-u imaju sposobnost rekurzije. Unutar funkcije možemo pozvati nju samu. Na prime, faktorijel nekog broja možemo generisati putem rekurzije na sledeći način:
+Funkcije u Python-u imaju sposobnost rekurzije. Unutar funkcije možemo pozvati nju samu. Na primer, faktorijel nekog broja možemo generisati putem rekurzije na sledeći način:
 
 ```python
 def faktorijel(n):
