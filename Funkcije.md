@@ -87,3 +87,46 @@ print(da_li_je_palindrom("kajmak"))
 HINT: Razmislite o upotrebi indeksacije niski i funkcija `len()` i `range()`. [Podsetnik o indeksaciji niski.](https://forum.freecodecamp.org/t/python-slice-start-stop-step/19202)
 
 ***
+
+## Lokalne promenljive
+
+U okviru funkcija možemo odrediti i koristiti promenljive koje nazivamo lokalnim promenljivama a koje karakteriše osobina da one vrednost imaju jedino unutar domena date funkcije, a van nje se one tretiraju kao nepostojeće.
+
+```python
+def mala_lokalna_promenljiva(x):
+    m = 2
+    return x * m
+
+print(mala_lokalna_promenljiva(3))
+print(mala_lokalna_promenljiva("hello"))
+print(m)
+```
+
+Promenljive postoje u svom *imenskom prostoru* i van nje mogu nositi neku drugu vrednost. Van funkcija radi se o globalnom imenskom prostoru, dok se unutar funkcije radi o lokalnom imenskom prostoru. Isprobajte sledeći kod:
+
+```python
+p = "Vrednosti kupujem lokalno, živim globalno."
+
+def mala_lokalna_promenljiva(x):
+    p = "Ja sam promenljiva iz funkcije."
+    return x + " " + p
+
+print(p)
+print(mala_lokalna_promenljiva("Da."))
+```
+
+*OPREZ!* Liste su promenljivi tipovi i lokalno im možemo promeniti vrednost.
+
+```python
+neka_lista = ["tek", "je", 3, "sata"]
+
+def oops(lista):
+    for i in range(len(lista)):
+        lista[i] = "promenjeno"
+
+print(neka_lista)
+oops(neka_lista)
+print(neka_lista)
+```
+
+## Rekurzija
