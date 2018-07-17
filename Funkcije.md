@@ -61,3 +61,17 @@ def da_li_je_mlađi_saradnik(ime):
 print(da_li_je_mlađi_saradnik("Aniko"))
 print(da_li_je_mlađi_saradnik("Jovana"))
 ```
+
+***
+### ZADATAK 1:
+
+Napišite funkciju koja prepoznaje palindrome koja će za sledeće pozive funkcije dati vrednosti naznačene u komentaru.
+
+```python
+da_li_je_palindrom("ANA VOLI MILOVANA")
+# >>> True
+da_li_je_palindrom("MILOVAN VOLI ANU")
+# >>> False
+```
+
+***
