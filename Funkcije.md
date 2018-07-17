@@ -65,6 +65,16 @@ print(da_li_je_mlađi_saradnik("Jovana"))
 ***
 ### ZADATAK 1:
 
+Napišite funkciju koja će kao svoj parametar moći da uzme neku rečenicu i kao povratnu informaciju vrati listu reči u rečenici.
+
+```python
+print(reči("Miloš je bio kreativan kada je smislio ovaj zadatak."))
+# >>> ["Miloš", "je", "bio", "kreativan", "kada", "je", "smislio", "ovaj", "zadatak"]
+```
+
+***
+### ZADATAK 2:
+
 Napišite funkciju koja prepoznaje palindrome koja će za sledeće pozive funkcije dati vrednosti naznačene u komentaru.
 
 ```python
