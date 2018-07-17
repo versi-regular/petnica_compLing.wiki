@@ -102,7 +102,7 @@ print(mala_lokalna_promenljiva("hello"))
 print(m)
 ```
 
-Promenljive postoje u svom *imenskom prostoru* i van nje mogu nositi neku drugu vrednost. Van funkcija radi se o globalnom imenskom prostoru, dok se unutar funkcije radi o lokalnom imenskom prostoru. Isprobajte sledeći kod:
+Promenljive postoje u svom **imenskom prostoru** i van nje mogu nositi neku drugu vrednost. Van funkcija radi se o globalnom imenskom prostoru, dok se unutar funkcije radi o lokalnom imenskom prostoru. Isprobajte sledeći kod:
 
 ```python
 p = "Vrednosti kupujem lokalno, živim globalno."
@@ -115,7 +115,7 @@ print(p)
 print(mala_lokalna_promenljiva("Da."))
 ```
 
-*OPREZ!* Liste su promenljivi tipovi i lokalno im možemo promeniti vrednost.
+**OPREZ!** Liste su promenljivi tipovi i lokalno im možemo promeniti vrednost.
 
 ```python
 neka_lista = ["tek", "je", 3, "sata"]
