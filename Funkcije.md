@@ -162,3 +162,31 @@ print(pp(["knjizi", "stalku", "stolu", "podu", "zemlji"]))
 ```
 
 ***
+
+## `if __name__ == '__main__':`
+
+Kada Python interpreter učita `.py` fajl sa izvornim kodom, on automatski izvršava sav kod koji se nalazi u tom fajlu. Međutim, neke `.py` fajlove ili funkcije iz drugih fajlova, kao što smo videli pod naslovom iznad, možemo da uvezemo u neki drugi fajl.
+
+Jedna od mogućih situacija jeste da mi želimo da uvezemo neke funkcije iz fajla koji i sam sadrži pozive funkcija. Međutim, mi želimo da pozovemo te funkcije u datom fajlu nad drugačijim promenljivama ili izvršimo neki kod na način na koji se to ne dešava u modulu koji uvozimo.
+
+Zbog ovoga postoji uslov za proveru da li se neki `.py` fajl pokreće kao glavni fajl koji izvršavamo ili kao modul `if __name__ == '__main__':`. Upotrebom ovog uslova osiguravamo da će kod koji za njim sledi biti izvršen jedino ako pokrenemo njega kao naš glavni `.py` fajl i neće biti izvršen ukoliko se taj sadržaj tog fajla uveze u neki drugi izvorni kod.
+
+Konvenciom preporučeni kostur programa u Python-u izgleda ovako:
+
+```python
+# uvoženje modula ili funkcija iz modula
+import modul_1
+import modul_2
+from modul_3 import neka_funkcija
+
+# definisanje funkcija
+def neka_druga_funkcija():
+    #kod funkcije
+    return povratna_informacija
+
+if __name__=='main':
+    # pozivi funkcija i ostali kod koji čini glavni program
+
+```
+
+Na ovaj način, ako je gornji program pokrenut kao glavni program, kod unutar uslova će se izvšiti. Međutim ukoliko isti fajl želimo da iskoristimo u nekom drugom programu kao modul, mi možemo pozvati njegove funkcije bez da se deo koda pod uslovom izvrši u tom slučaju.
