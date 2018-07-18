@@ -165,19 +165,57 @@ print(pp(["knjizi", "stalku", "stolu", "podu", "zemlji"]))
 
 ## Moduli
 
-U gornjim primerima videli smo kako da definišemo funkcije u istom fajlu u kojem se one i pozivaju. Međutim, Python nam omogućava i da funkcije ili grupe funkcija čuvamo u nekom drugom fajlu i uvezemo ih u naš program po potrebi. Ovo možemo da uradimo putem komande `import` koju smo već koristili za pozivanje funkcija koje se odnose na regularne izraze.
+U gornjim primerima videli smo kako da definišemo funkcije u istom fajlu u kojem se one i pozivaju. Međutim, Python nam omogućava i da funkcije ili grupe funkcija čuvamo u nekom drugom fajlu i uvezemo u naš program po potrebi. Ovo možemo da uradimo putem komande `import` koju smo već koristili za pozivanje funkcija koje se odnose na regularne izraze.
 
+Na primer, možemo da imamo fajl sa funkcijama koje se odnose na rečnik pod nazivom `funkcije_za_rečnike.py` koji izgleda ovako:
+```python
+def ispiši_odrednice(rečnik):
+    for key in rečnik.keys():
+        print(key)
 
+def ispiši_sortiran_rečnik(rečnik):
+    for key in sorted(rečnik.keys()):
+        print(key + "\t\t" + str(rečnik[key]))
+
+def ispiši_sortiran_rečnik_po_vrednostima(rečnik):
+    for key, value in sorted(mydict.iteritems(), key=lambda (k,v): (v,k)):
+        print(key + "\t\t" + str(value))
+```
+
+U nekom kodu zatim možemo uvesti ove funkcije i pozvati ih na sledeći način:
+```python
+import funkcije_za_rečnike
+
+reči_sa_frekvencom = {"najopasnija":95, "burek":295, "pašenog":30, "dašak":90, "bivstvovanje":89, "ispitanica":95, "neznanje":1148}
+
+funkcije_za_rečnike.ispiši_odrednice(reči_sa_frekvencom)
+funkcije_za_rečnike.ispiši_sortiran_rečnik_po_vrednostima(reči_sa_frekvencom)
+
+```
+
+Ukoliko je ime fajla iz koje uvozimo predugačko, možemo ga preimenovati na sledeći način:
+```python
+import funkcije_za_rečnike as fr
+```
+
+Takođe možemo da uvezemo i samo određene funkcije iz nekog modula i to na sledeći način:
+```python
+from funkcije_za_rečnike import ispiši_sortiran_rečnik_po_vrednostima
+
+reči_sa_frekvencom = {"najopasnija":95, "burek":295, "pašenog":30, "dašak":90, "bivstvovanje":89, "ispitanica":95, "neznanje":1148}
+
+ispiši_sortiran_rečnik_po_vrednostima(reči_sa_frekvencom)
+```
 
 ## `if __name__ == '__main__':`
 
-Kada Python interpreter učita `.py` fajl sa izvornim kodom, on automatski izvršava sav kod koji se nalazi u tom fajlu. Međutim, neke `.py` fajlove ili funkcije iz drugih fajlova, kao što smo videli pod naslovom iznad, možemo da uvezemo u neki drugi fajl.
+Kada Python interpreter učita `.py` fajl sa izvornim kodom, on automatski izvršava ceo kod koji se nalazi u tom fajlu. Međutim, neke `.py` fajlove ili funkcije iz drugih fajlova, kao što smo videli pod naslovom iznad, možemo da uvezemo u neki drugi fajl.
 
 Jedna od mogućih situacija jeste da mi želimo da uvezemo neke funkcije iz fajla koji i sam sadrži pozive funkcija. Međutim, mi želimo da pozovemo te funkcije u datom fajlu nad drugačijim promenljivama ili izvršimo neki kod na način na koji se to ne dešava u modulu koji uvozimo.
 
 Zbog ovoga postoji uslov za proveru da li se neki `.py` fajl pokreće kao glavni fajl koji izvršavamo ili kao modul `if __name__ == '__main__':`. Upotrebom ovog uslova osiguravamo da će kod koji za njim sledi biti izvršen jedino ako pokrenemo njega kao naš glavni `.py` fajl i neće biti izvršen ukoliko se taj sadržaj tog fajla uveze u neki drugi izvorni kod.
 
-Konvenciom preporučeni kostur programa u Python-u izgleda ovako:
+Konvencijom preporučeni kostur programa u Python-u izgleda ovako:
 
 ```python
 # uvoženje modula ili funkcija iz modula
