@@ -178,7 +178,7 @@ def ispiši_sortiran_rečnik(rečnik):
         print(key + "\t\t" + str(rečnik[key]))
 
 def ispiši_sortiran_rečnik_po_vrednostima(rečnik):
-    for key, value in sorted(mydict.iteritems(), key=lambda (k,v): (v,k)):
+    for key, value in sorted(rečnik.iteritems(), key=lambda (k,v): (v,k)):
         print(key + "\t\t" + str(value))
 ```
 
