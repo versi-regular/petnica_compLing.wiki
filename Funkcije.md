@@ -163,6 +163,12 @@ print(pp(["knjizi", "stalku", "stolu", "podu", "zemlji"]))
 
 ***
 
+## Moduli
+
+U gornjim primerima videli smo kako da definišemo funkcije u istom fajlu u kojem se one i pozivaju. Međutim, Python nam omogućava i da funkcije ili grupe funkcija čuvamo u nekom drugom fajlu i uvezemo ih u naš program po potrebi. Ovo možemo da uradimo putem komande `import` koju smo već koristili za pozivanje funkcija koje se odnose na regularne izraze.
+
+
+
 ## `if __name__ == '__main__':`
 
 Kada Python interpreter učita `.py` fajl sa izvornim kodom, on automatski izvršava sav kod koji se nalazi u tom fajlu. Međutim, neke `.py` fajlove ili funkcije iz drugih fajlova, kao što smo videli pod naslovom iznad, možemo da uvezemo u neki drugi fajl.
