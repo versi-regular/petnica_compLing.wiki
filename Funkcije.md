@@ -236,3 +236,14 @@ if __name__=='main':
 ```
 
 Na ovaj način, ako je gornji program pokrenut kao glavni program, kod unutar uslova će se izvšiti. Međutim ukoliko isti fajl želimo da iskoristimo u nekom drugom programu kao modul, mi možemo pozvati njegove funkcije bez da se deo koda pod uslovom izvrši u tom slučaju.
+
+***
+### ZADATAK 4:
+
+Pripremite modul za rad sa korpusom SrWaC koji će sadržati sledeće funkcije:
+* `učitaj_sadržaj_korpusa`
+* `izbroj_frekvence_reči`
+* `izbroj_frekvence_lema`
+* `ispiši_reči_po_frekvenci`
+
+Koje bismo još funkcije mogli da iskoristimo?
