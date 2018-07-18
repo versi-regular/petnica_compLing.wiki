@@ -178,7 +178,7 @@ def ispiši_sortiran_rečnik(rečnik):
         print(key + "\t\t" + str(rečnik[key]))
 
 def ispiši_sortiran_rečnik_po_vrednostima(rečnik):
-    for key, value in sorted(rečnik.iteritems(), key=lambda (k,v): (v,k)):
+    for key, value in sorted(rečnik.items(), key=lambda kv: kv[1], reverse=True):
         print(key + "\t\t" + str(value))
 ```
 
@@ -188,7 +188,9 @@ import funkcije_za_rečnike
 
 reči_sa_frekvencom = {"najopasnija":95, "burek":295, "pašenog":30, "dašak":90, "bivstvovanje":89, "ispitanica":95, "neznanje":1148}
 
+print("REČI SA FREKVENCOM")
 funkcije_za_rečnike.ispiši_odrednice(reči_sa_frekvencom)
+print("SORTIRANE REČI PO FREKVENCI")
 funkcije_za_rečnike.ispiši_sortiran_rečnik_po_vrednostima(reči_sa_frekvencom)
 
 ```
