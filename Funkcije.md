@@ -253,9 +253,11 @@ Na ovaj način, ako je gornji program pokrenut kao glavni program, kod unutar us
 ### ZADATAK 4:
 
 Pripremite modul za rad sa korpusom srWaC (`corpus_sample.xml`) koji će sadržati sledeće funkcije:
-* `učitaj_sadržaj_korpusa` - Ova funkcija treba da kao svoj argument uzme ime fajla, otvori fajl, učita njegov sadržaj, ukloni nepotrebne delove i sačuva
-* `izbroj_frekvence_reči`
-* `izbroj_frekvence_lema`
-* `ispiši_reči_po_frekvenci`
+* `učitaj_sadržaj_korpusa` - Ova funkcija treba da kao svoj argument uzme ime fajla, otvori fajl, učita njegov sadržaj, ukloni nepotrebne delove i sačuva reč, reč sa malim slovima, lemu i oznaku za vrstu reči kao listu unutar liste koja će sadržati sve unose iz korpusa.
+* `izbroj_frekvence_reči` - Ova funkcija treba da kao svoj argument uzme listu koja sadrži liste unosa iz korpusa, izdvoji reči, izračuna njihovu frekvencu i vrati rečnik koji sadrži reči i frekvence.
+* `izbroj_frekvence_lema` - Ova funkcija treba da kao svoj argument uzme listu koja sadrži liste unosa iz korpusa, izdvoji leme, izračuna njihovu frekvencu i vrati rečnik koji sadrži leme i frekvence.
+* `ispiši_po_frekvenci` - Ova funkcija treba da kao svoj argument uzme rečnik frekvenci i ime izlaznog fajla i u fajl ispiše sortirane unose sa njihovom frekvencom.
 
-Koje bismo još funkcije mogli da iskoristimo?
+U novom fajlu učitajte modul i pozovite njegove funkcije ukoliko se taj fajl pokrene kao glavni fajl.
+
+Koje bismo još funkcije mogli da dodamo?
