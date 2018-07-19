@@ -182,7 +182,8 @@ def ispiši_sortiran_rečnik_po_vrednostima(rečnik):
         print(key + "\t\t" + str(value))
 ```
 
-U nekom kodu zatim možemo uvesti ove funkcije i pozvati ih na sledeći način:
+Ovaj fajl sadrži samo definicije funkcija koje se odnose na rečnike i u njemu ne postoje pozivi funkcija. Takav tip fajla nazivamo modulom. Module možemo da iskoristimo u nekom kodu u kojem ćemo uvesti funkcije modula i pozvati ih na sledeći način:
+
 ```python
 import funkcije_za_rečnike
 
@@ -195,9 +196,18 @@ funkcije_za_rečnike.ispiši_sortiran_rečnik_po_vrednostima(reči_sa_frekvencom
 
 ```
 
-Ukoliko je ime fajla iz koje uvozimo predugačko, možemo ga preimenovati na sledeći način:
+Kada funkcije uvozimo komandom `import`, ispred imena funkcije moramo da referišemo na modul (naziv fajla) iz kojeg je ona uvezena. Ukoliko je ime fajla iz koje uvozimo predugačko, možemo ga preimenovati na sledeći način.
+
 ```python
 import funkcije_za_rečnike as fr
+```
+
+Uvođenjem skraćenice sada funkcije možemo pozivati kao:
+```python
+print("REČI SA FREKVENCOM")
+fr.ispiši_odrednice(reči_sa_frekvencom)
+print("SORTIRANE REČI PO FREKVENCI")
+fr.ispiši_sortiran_rečnik_po_vrednostima(reči_sa_frekvencom)
 ```
 
 Takođe možemo da uvezemo i samo određene funkcije iz nekog modula i to na sledeći način:
@@ -208,6 +218,8 @@ reči_sa_frekvencom = {"najopasnija":95, "burek":295, "pašenog":30, "dašak":90
 
 ispiši_sortiran_rečnik_po_vrednostima(reči_sa_frekvencom)
 ```
+
+Upotrebom operatora `from`, direktno uvozimo određene funkcije i više ne moramo da referišemo na modul iz kojeg su one uvezene prilikom njihovog pozivanja.
 
 ## `if __name__ == '__main__':`
 
@@ -240,8 +252,8 @@ Na ovaj način, ako je gornji program pokrenut kao glavni program, kod unutar us
 ***
 ### ZADATAK 4:
 
-Pripremite modul za rad sa korpusom SrWaC koji će sadržati sledeće funkcije:
-* `učitaj_sadržaj_korpusa`
+Pripremite modul za rad sa korpusom srWaC (`corpus_sample.xml`) koji će sadržati sledeće funkcije:
+* `učitaj_sadržaj_korpusa` - Ova funkcija treba da kao svoj argument uzme ime fajla, otvori fajl, učita njegov sadržaj, ukloni nepotrebne delove i sačuva
 * `izbroj_frekvence_reči`
 * `izbroj_frekvence_lema`
 * `ispiši_reči_po_frekvenci`
